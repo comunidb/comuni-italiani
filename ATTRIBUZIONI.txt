@@ -14,7 +14,5 @@ Questo archivio è costruito ogni mese a partire da fonti pubbliche. Le fonti e 
   Open Database License (ODbL) 1.0: https://www.openstreetmap.org/copyright
   Le tabelle derivate da OpenStreetMap (CAP, CAP per via, quartieri e zone per CAP) restano sotto
   licenza ODbL: chi le riceve può ridistribuirle alle condizioni della ODbL.
-- Wikidata: santo patrono, giorno della festa e prefisso telefonico. Licenza CC0 1.0.
-  https://www.wikidata.org
 
 I dati sono forniti così come sono, senza garanzia di completezza o esattezza.
