@@ -1,0 +1,503 @@
+﻿codice_istat,comune,cap,zona
+010025,Genova,16121,Centro Est
+010025,Genova,16121,Medio Levante
+010025,Genova,16122,Centro Est
+010025,Genova,16123,Centro Est
+010025,Genova,16124,Centro Est
+010025,Genova,16125,Centro Est
+010025,Genova,16126,Centro Est
+010025,Genova,16126,Centro Ovest
+010025,Genova,16127,Centro Ovest
+010025,Genova,16127,Centro Est
+010025,Genova,16128,Centro Est
+010025,Genova,16129,Medio Levante
+010025,Genova,16131,Medio Levante
+010025,Genova,16131,Levante
+010025,Genova,16132,Medio Levante
+010025,Genova,16132,Levante
+010025,Genova,16132,Bassa Val Bisagno
+010025,Genova,16134,Centro Est
+010025,Genova,16135,Centro Est
+010025,Genova,16136,Centro Est
+010025,Genova,16137,Bassa Val Bisagno
+010025,Genova,16137,Media Val Bisagno
+010025,Genova,16138,Media Val Bisagno
+010025,Genova,16139,Media Val Bisagno
+010025,Genova,16139,Bassa Val Bisagno
+010025,Genova,16141,Media Val Bisagno
+010025,Genova,16142,Bassa Val Bisagno
+010025,Genova,16143,Bassa Val Bisagno
+010025,Genova,16144,Bassa Val Bisagno
+010025,Genova,16145,Medio Levante
+010025,Genova,16146,Medio Levante
+010025,Genova,16147,Levante
+010025,Genova,16147,Medio Levante
+010025,Genova,16148,Levante
+010025,Genova,16149,Centro Ovest
+010025,Genova,16151,Centro Ovest
+010025,Genova,16152,Medio Ponente
+010025,Genova,16153,Medio Ponente
+010025,Genova,16154,Medio Ponente
+010025,Genova,16154,Ponente
+010025,Genova,16155,Ponente
+010025,Genova,16156,Ponente
+010025,Genova,16157,Ponente
+010025,Genova,16158,Ponente
+010025,Genova,16159,Val Polcevera
+010025,Genova,16161,Val Polcevera
+010025,Genova,16162,Val Polcevera
+010025,Genova,16163,Val Polcevera
+010025,Genova,16164,Val Polcevera
+010025,Genova,16165,Media Val Bisagno
+010025,Genova,16167,Levante
+015146,Milano,20121,Brera
+015146,Milano,20121,Duomo
+015146,Milano,20122,Guastalla
+015146,Milano,20122,Duomo
+015146,Milano,20122,Vigentina
+015146,Milano,20122,Ticinese
+015146,Milano,20123,Duomo
+015146,Milano,20123,Magenta - San Vittore
+015146,Milano,20123,Ticinese
+015146,Milano,20124,Centrale
+015146,Milano,20124,Buenos Aires - Venezia
+015146,Milano,20124,Isola
+015146,Milano,20124,Maciachini - Maggiolina
+015146,Milano,20124,Garibaldi Repubblica
+015146,Milano,20125,Greco
+015146,Milano,20125,Maciachini - Maggiolina
+015146,Milano,20125,Centrale
+015146,Milano,20126,Viale Monza
+015146,Milano,20126,Bicocca
+015146,Milano,20127,Padova
+015146,Milano,20127,Loreto
+015146,Milano,20127,Viale Monza
+015146,Milano,20128,Viale Monza
+015146,Milano,20128,Adriano
+015146,Milano,20129,Buenos Aires - Venezia
+015146,Milano,20129,XXII Marzo
+015146,Milano,20129,Guastalla
+015146,Milano,20131,Buenos Aires - Venezia
+015146,Milano,20131,Città Studi
+015146,Milano,20131,Loreto
+015146,Milano,20132,Padova
+015146,Milano,20132,Parco Lambro - Cimiano
+015146,Milano,20133,Città Studi
+015146,Milano,20133,Corsica
+015146,Milano,20133,Buenos Aires - Venezia
+015146,Milano,20134,Lambrate
+015146,Milano,20134,Parco Lambro - Cimiano
+015146,Milano,20134,Parco Forlanini - Ortica
+015146,Milano,20135,Porta Romana
+015146,Milano,20135,XXII Marzo
+015146,Milano,20135,Guastalla
+015146,Milano,20136,Ticinese
+015146,Milano,20136,Vigentina
+015146,Milano,20137,Umbria - Molise
+015146,Milano,20137,Ortomercato
+015146,Milano,20137,Corsica
+015146,Milano,20138,Mecenate
+015146,Milano,20138,Rogoredo
+015146,Milano,20138,Parco Monluè - Ponte Lambro
+015146,Milano,20138,Triulzo Superiore
+015146,Milano,20139,Scalo Romana
+015146,Milano,20139,Lodi - Corvetto
+015146,Milano,20139,Chiaravalle
+015146,Milano,20141,Stadera
+015146,Milano,20141,Ripamonti
+015146,Milano,20141,Tibaldi
+015146,Milano,20141,Ex Om - Morivione
+015146,Milano,20142,Gratosoglio - Ticinello
+015146,Milano,20142,Stadera
+015146,Milano,20142,Barona
+015146,Milano,20142,Ronchetto Sul Naviglio
+015146,Milano,20142,San Cristoforo
+015146,Milano,20142,Cantalupa
+015146,Milano,20143,Navigli
+015146,Milano,20143,San Cristoforo
+015146,Milano,20143,Ronchetto Sul Naviglio
+015146,Milano,20144,Tortona
+015146,Milano,20144,Navigli
+015146,Milano,20144,Washington
+015146,Milano,20144,Magenta - San Vittore
+015146,Milano,20145,Pagano
+015146,Milano,20145,Magenta - San Vittore
+015146,Milano,20146,Bande Nere
+015146,Milano,20146,Washington
+015146,Milano,20146,Giambellino
+015146,Milano,20147,Lorenteggio
+015146,Milano,20147,Bande Nere
+015146,Milano,20147,Giambellino
+015146,Milano,20148,Selinunte
+015146,Milano,20148,San Siro
+015146,Milano,20148,De Angeli - Monte Rosa
+015146,Milano,20148,Qt 8
+015146,Milano,20149,De Angeli - Monte Rosa
+015146,Milano,20149,Portello
+015146,Milano,20149,Villapizzone
+015146,Milano,20149,Washington
+015146,Milano,20149,Pagano
+015146,Milano,20151,Gallaratese
+015146,Milano,20151,Maggiore - Musocco
+015146,Milano,20151,Villapizzone
+015146,Milano,20151,Trenno
+015146,Milano,20152,Lorenteggio
+015146,Milano,20152,Muggiano
+015146,Milano,20152,Baggio
+015146,Milano,20152,Forze Armate
+015146,Milano,20153,Quinto Romano
+015146,Milano,20153,Parco Bosco In Città
+015146,Milano,20153,Quarto Cagnino
+015146,Milano,20153,Baggio
+015146,Milano,20153,Forze Armate
+015146,Milano,20154,Sarpi
+015146,Milano,20154,Garibaldi Repubblica
+015146,Milano,20155,Ghisolfa
+015146,Milano,20155,Villapizzone
+015146,Milano,20156,Villapizzone
+015146,Milano,20156,Bovisa
+015146,Milano,20156,Maggiore - Musocco
+015146,Milano,20157,Quarto Oggiaro
+015146,Milano,20157,Stephenson
+015146,Milano,20157,Sacco
+015146,Milano,20157,Bovisa
+015146,Milano,20158,Bovisa
+015146,Milano,20158,Dergano
+015146,Milano,20158,Farini
+015146,Milano,20159,Isola
+015146,Milano,20159,Maciachini - Maggiolina
+015146,Milano,20159,Farini
+015146,Milano,20161,Affori
+015146,Milano,20161,Bruzzano
+015146,Milano,20161,Comasina
+015146,Milano,20162,Niguarda - Cà Granda
+022205,Trento,38121,Centro Storico - Piedicastello
+022205,Trento,38121,Gardolo
+022205,Trento,38121,Argentario
+022205,Trento,38121,Meano
+022205,Trento,38122,Centro Storico - Piedicastello
+022205,Trento,38122,San Giuseppe - Santa Chiara
+022205,Trento,38122,Oltrefersina
+022205,Trento,38123,Mattarello
+022205,Trento,38123,Oltrefersina
+022205,Trento,38123,Ravina Romagnano
+022205,Trento,38123,Povo
+022205,Trento,38123,Villazzano
+022205,Trento,38123,Bondone
+022205,Trento,38123,Sardagna
+027042,Venezia,30121,Venezia-Murano-Burano
+027042,Venezia,30122,Venezia-Murano-Burano
+027042,Venezia,30123,Venezia-Murano-Burano
+027042,Venezia,30124,Venezia-Murano-Burano
+027042,Venezia,30125,Venezia-Murano-Burano
+027042,Venezia,30126,Lido-Pellestrina
+027042,Venezia,30133,Venezia-Murano-Burano
+027042,Venezia,30135,Venezia-Murano-Burano
+027042,Venezia,30141,Venezia-Murano-Burano
+027042,Venezia,30142,Venezia-Murano-Burano
+027042,Venezia,30170,Mestre-Carpenedo
+027042,Venezia,30171,Mestre-Carpenedo
+027042,Venezia,30172,Mestre-Carpenedo
+027042,Venezia,30173,Mestre-Carpenedo
+027042,Venezia,30173,Favaro Veneto
+027042,Venezia,30174,Mestre-Carpenedo
+027042,Venezia,30174,Chirignago-Zelarino
+027042,Venezia,30175,Marghera
+027042,Venezia,30176,Marghera
+032006,Trieste,34121,Città Nuova-Barriera Nuova-San Vito-Città Vecchia
+032006,Trieste,34122,Città Nuova-Barriera Nuova-San Vito-Città Vecchia
+032006,Trieste,34122,Barriera Vecchia-San Giacomo
+032006,Trieste,34123,Città Nuova-Barriera Nuova-San Vito-Città Vecchia
+032006,Trieste,34124,Città Nuova-Barriera Nuova-San Vito-Città Vecchia
+032006,Trieste,34125,Città Nuova-Barriera Nuova-San Vito-Città Vecchia
+032006,Trieste,34125,Barriera Vecchia-San Giacomo
+032006,Trieste,34126,Roiano-Gretta-Barcola-Cologna-Scorcola
+032006,Trieste,34126,San Giovanni-Chiadino-Rozzol
+032006,Trieste,34126,Città Nuova-Barriera Nuova-San Vito-Città Vecchia
+032006,Trieste,34126,Barriera Vecchia-San Giacomo
+032006,Trieste,34127,Roiano-Gretta-Barcola-Cologna-Scorcola
+032006,Trieste,34128,San Giovanni-Chiadino-Rozzol
+032006,Trieste,34129,Barriera Vecchia-San Giacomo
+032006,Trieste,34131,Barriera Vecchia-San Giacomo
+032006,Trieste,34132,Città Nuova-Barriera Nuova-San Vito-Città Vecchia
+032006,Trieste,34133,Città Nuova-Barriera Nuova-San Vito-Città Vecchia
+032006,Trieste,34133,Roiano-Gretta-Barcola-Cologna-Scorcola
+032006,Trieste,34134,Roiano-Gretta-Barcola-Cologna-Scorcola
+032006,Trieste,34134,Città Nuova-Barriera Nuova-San Vito-Città Vecchia
+032006,Trieste,34135,Roiano-Gretta-Barcola-Cologna-Scorcola
+032006,Trieste,34135,Città Nuova-Barriera Nuova-San Vito-Città Vecchia
+032006,Trieste,34136,Roiano-Gretta-Barcola-Cologna-Scorcola
+032006,Trieste,34137,Barriera Vecchia-San Giacomo
+032006,Trieste,34137,Servola-Chiarbola-Valmaura-Borgo San Sergio
+032006,Trieste,34138,Barriera Vecchia-San Giacomo
+032006,Trieste,34139,San Giovanni-Chiadino-Rozzol
+032006,Trieste,34139,Barriera Vecchia-San Giacomo
+032006,Trieste,34141,Barriera Vecchia-San Giacomo
+032006,Trieste,34141,San Giovanni-Chiadino-Rozzol
+032006,Trieste,34142,San Giovanni-Chiadino-Rozzol
+032006,Trieste,34142,Barriera Vecchia-San Giacomo
+032006,Trieste,34143,Città Nuova-Barriera Nuova-San Vito-Città Vecchia
+032006,Trieste,34144,Barriera Vecchia-San Giacomo
+032006,Trieste,34145,Servola-Chiarbola-Valmaura-Borgo San Sergio
+032006,Trieste,34146,Servola-Chiarbola-Valmaura-Borgo San Sergio
+032006,Trieste,34147,Servola-Chiarbola-Valmaura-Borgo San Sergio
+032006,Trieste,34148,Servola-Chiarbola-Valmaura-Borgo San Sergio
+032006,Trieste,34149,Servola-Chiarbola-Valmaura-Borgo San Sergio
+032006,Trieste,34149,Altipiano Est
+032006,Trieste,34149,Barriera Vecchia-San Giacomo
+032006,Trieste,34151,Altipiano Est
+032006,Trieste,34151,Altipiano Ovest
+032006,Trieste,34151,Roiano-Gretta-Barcola-Cologna-Scorcola
+037006,Bologna,40121,Porto-Saragozza
+037006,Bologna,40121,Santo Stefano
+037006,Bologna,40122,Porto-Saragozza
+037006,Bologna,40123,Porto-Saragozza
+037006,Bologna,40124,Santo Stefano
+037006,Bologna,40125,Santo Stefano
+037006,Bologna,40126,Santo Stefano
+037006,Bologna,40126,San Donato-San Vitale
+037006,Bologna,40127,San Donato-San Vitale
+037006,Bologna,40128,Quartiere Navile
+037006,Bologna,40128,San Donato-San Vitale
+037006,Bologna,40129,Quartiere Navile
+037006,Bologna,40131,Quartiere Navile
+037006,Bologna,40131,Porto-Saragozza
+037006,Bologna,40132,Borgo Panigale-Reno
+037006,Bologna,40133,Borgo Panigale-Reno
+037006,Bologna,40133,Porto-Saragozza
+037006,Bologna,40134,Porto-Saragozza
+037006,Bologna,40135,Porto-Saragozza
+037006,Bologna,40135,Borgo Panigale-Reno
+037006,Bologna,40136,Santo Stefano
+037006,Bologna,40137,Santo Stefano
+037006,Bologna,40138,San Donato-San Vitale
+037006,Bologna,40139,Savena
+037006,Bologna,40139,Santo Stefano
+037006,Bologna,40141,Savena
+058091,Roma,00118,Casal Morena
+058091,Roma,00119,Ostia Antica
+058091,Roma,00120,Borgo
+058091,Roma,00121,Lido di Ostia Ponente
+058091,Roma,00122,Lido di Ostia Levante
+058091,Roma,00122,Casal Palocco
+058091,Roma,00122,Lido di Castel Fusano
+058091,Roma,00123,Cesano
+058091,Roma,00123,Santa Maria di Galeria
+058091,Roma,00123,La Storta
+058091,Roma,00123,Isola Farnese
+058091,Roma,00124,Casal Palocco
+058091,Roma,00124,Castel Fusano
+058091,Roma,00125,Casal Palocco
+058091,Roma,00125,Acilia Sud
+058091,Roma,00126,Acilia Nord
+058091,Roma,00127,Mezzocammino
+058091,Roma,00128,Tor de' Cenci
+058091,Roma,00128,Vallerano
+058091,Roma,00128,Castel Porziano
+058091,Roma,00131,Settecamini
+058091,Roma,00132,Borghesiana
+058091,Roma,00132,Lunghezza
+058091,Roma,00132,Torre Angela
+058091,Roma,00132,Acqua Vergine
+058091,Roma,00133,Torrenova
+058091,Roma,00133,Torre Gaia
+058091,Roma,00133,Borghesiana
+058091,Roma,00133,Torre Angela
+058091,Roma,00134,Castel di Leva
+058091,Roma,00135,Della Vittoria
+058091,Roma,00135,Primavalle
+058091,Roma,00136,Trionfale
+058091,Roma,00136,Della Vittoria
+058091,Roma,00137,Monte Sacro Alto
+058091,Roma,00137,Casal Boccone
+058091,Roma,00137,San Basilio
+058091,Roma,00137,Ponte Mammolo
+058091,Roma,00138,Castel Giubileo
+058091,Roma,00138,Marcigliana
+058091,Roma,00139,Castel Giubileo
+058091,Roma,00139,Monte Sacro
+058091,Roma,00139,Val Melaina
+058091,Roma,00139,Casal Boccone
+058091,Roma,00139,Tor San Giovanni
+058091,Roma,00141,Monte Sacro
+058091,Roma,00142,Ardeatino
+058091,Roma,00143,Giuliano-Dalmata
+058091,Roma,00143,Fonte Ostiense
+058091,Roma,00144,E.U.R.
+058091,Roma,00144,Torrino
+058091,Roma,00145,Ostiense
+058091,Roma,00146,Portuense
+058091,Roma,00146,Ostiense
+058091,Roma,00147,Ardeatino
+058091,Roma,00147,Ostiense
+058091,Roma,00148,Portuense
+058091,Roma,00148,Gianicolense
+058091,Roma,00148,Ponte Galeria
+058091,Roma,00149,Portuense
+058091,Roma,00149,Gianicolense
+058091,Roma,00151,Gianicolense
+058091,Roma,00152,Gianicolense
+058091,Roma,00153,Trastevere
+058091,Roma,00153,Testaccio
+058091,Roma,00153,Gianicolense
+058091,Roma,00153,San Saba
+058091,Roma,00153,Ripa
+058091,Roma,00154,Ostiense
+058091,Roma,00155,Tor Sapienza
+058091,Roma,00155,Tor Cervara
+058091,Roma,00155,Torre Spaccata
+058091,Roma,00155,Collatino
+058091,Roma,00156,San Basilio
+058091,Roma,00156,Ponte Mammolo
+058091,Roma,00157,Pietralata
+058091,Roma,00158,Pietralata
+058091,Roma,00159,Collatino
+058091,Roma,00159,Tiburtino
+058091,Roma,00161,Nomentano
+058091,Roma,00162,Nomentano
+058091,Roma,00163,Gianicolense
+058091,Roma,00164,Gianicolense
+058091,Roma,00165,Aurelio
+058091,Roma,00165,Trionfale
+058091,Roma,00165,Trastevere
+058091,Roma,00166,Casalotti
+058091,Roma,00166,Aurelio
+058091,Roma,00166,Castel di Guido
+058091,Roma,00167,Aurelio
+058091,Roma,00167,Primavalle
+058091,Roma,00168,Primavalle
+058091,Roma,00168,Trionfale
+058091,Roma,00169,Don Bosco
+058091,Roma,00169,Torre Maura
+058091,Roma,00169,Torre Spaccata
+058091,Roma,00171,Prenestino-Centocelle
+058091,Roma,00171,Prenestino-Labicano
+058091,Roma,00171,Alessandrino
+058091,Roma,00172,Prenestino-Centocelle
+058091,Roma,00172,Alessandrino
+058091,Roma,00172,Prenestino-Labicano
+058091,Roma,00173,Torrenova
+058091,Roma,00173,Torre Maura
+058091,Roma,00173,Capannelle
+058091,Roma,00173,Casal Morena
+058091,Roma,00173,Don Bosco
+058091,Roma,00174,Appio Claudio
+058091,Roma,00174,Tuscolano
+058091,Roma,00174,Don Bosco
+058091,Roma,00175,Don Bosco
+058091,Roma,00175,Tuscolano
+058091,Roma,00176,Prenestino-Labicano
+058091,Roma,00177,Prenestino-Labicano
+058091,Roma,00177,Collatino
+058091,Roma,00177,Tuscolano
+058091,Roma,00178,Aeroporto di Ciampino
+058091,Roma,00178,Tuscolano
+058091,Roma,00178,Appio Claudio
+058091,Roma,00178,Capannelle
+058091,Roma,00178,Appio-Pignatelli
+058091,Roma,00179,Tuscolano
+058091,Roma,00179,Appio-Latino
+058091,Roma,00181,Tuscolano
+058091,Roma,00182,Tuscolano
+058091,Roma,00182,Prenestino-Labicano
+058091,Roma,00183,Appio-Latino
+058091,Roma,00183,Tuscolano
+058091,Roma,00184,Monti
+058091,Roma,00184,Castro Pretorio
+058091,Roma,00185,Esquilino
+058091,Roma,00185,Castro Pretorio
+058091,Roma,00185,Tiburtino
+058091,Roma,00186,Ponte
+058091,Roma,00186,Regola
+058091,Roma,00186,Parione
+058091,Roma,00186,Colonna
+058091,Roma,00186,Campo Marzio
+058091,Roma,00186,Sant'Eustachio
+058091,Roma,00187,Colonna
+058091,Roma,00187,Trevi
+058091,Roma,00187,Campo Marzio
+058091,Roma,00187,Sallustiano
+058091,Roma,00188,Labaro
+058091,Roma,00188,Prima Porta
+058091,Roma,00189,Tomba di Nerone
+058091,Roma,00189,La Giustiniana
+058091,Roma,00189,Tor di Quinto
+058091,Roma,00191,Tor di Quinto
+058091,Roma,00191,Grottarossa
+058091,Roma,00192,Prati
+058091,Roma,00192,Trionfale
+058091,Roma,00193,Borgo
+058091,Roma,00193,Prati
+058091,Roma,00194,Della Vittoria
+058091,Roma,00195,Della Vittoria
+058091,Roma,00196,Flaminio
+058091,Roma,00196,Parioli
+058091,Roma,00196,Pinciano
+058091,Roma,00197,Pinciano
+058091,Roma,00197,Parioli
+058091,Roma,00198,Salario
+058091,Roma,00198,Pinciano
+058091,Roma,00198,Trieste
+058091,Roma,00199,Trieste
+072006,Bari,70121,Murat
+072006,Bari,70121,Quartiere Umbertino
+072006,Bari,70122,Murat
+072006,Bari,70122,San Nicola
+072006,Bari,70123,Libertà
+072006,Bari,70123,Murat
+072006,Bari,70123,Marconi
+072006,Bari,70124,Picone
+072006,Bari,70124,Poggiofranco
+072006,Bari,70124,Carrassi
+072006,Bari,70125,Carrassi
+072006,Bari,70125,San Pasquale
+072006,Bari,70125,Mungivacca
+072006,Bari,70126,Mungivacca
+072006,Bari,70126,San Pasquale
+072006,Bari,70126,Madonnella
+072006,Bari,70126,Carrassi
+072006,Bari,70127,Santo Spirito
+072006,Bari,70128,Palese
+072006,Bari,70131,Santa Rita
+072006,Bari,70132,San Girolamo
+072006,Bari,70132,Marconi
+118006,Cagliari,09121,Is Mirrionis
+118006,Cagliari,09121,Mulinu Becciu
+118006,Cagliari,09121,San Michele
+118006,Cagliari,09122,Sant'Avendrace-Santa Gilla
+118006,Cagliari,09122,San Michele
+118006,Cagliari,09122,Tuvixeddu-Tuvumannu
+118006,Cagliari,09123,Stampaxi/Stampace
+118006,Cagliari,09123,Sant'Avendrace-Santa Gilla
+118006,Cagliari,09123,Tuvixeddu-Tuvumannu
+118006,Cagliari,09123,Lapola/Marina
+118006,Cagliari,09124,Stampaxi/Stampace
+118006,Cagliari,09124,Lapola/Marina
+118006,Cagliari,09124,Castedd'e susu/Castello
+118006,Cagliari,09125,Bonaria
+118006,Cagliari,09125,Lapola/Marina
+118006,Cagliari,09126,Bonaria
+118006,Cagliari,09126,Monte Mixi
+118006,Cagliari,09126,Quartiere del Sole
+118006,Cagliari,09126,Nuovo Borgo Sant'Elia
+118006,Cagliari,09126,Poetto-Medau su Cramu
+118006,Cagliari,09126,La Palma
+118006,Cagliari,09126,Monte Urpinu
+118006,Cagliari,09127,La Vega
+118006,Cagliari,09127,Biddanoa/Villanova
+118006,Cagliari,09127,San Benedetto
+118006,Cagliari,09127,Bonaria
+118006,Cagliari,09128,San Benedetto
+118006,Cagliari,09128,Sant'Alenixedda
+118006,Cagliari,09129,Monte Urpinu
+118006,Cagliari,09129,Genneruxi
+118006,Cagliari,09129,Sant'Alenixedda
+118006,Cagliari,09131,Fonsarda
+118006,Cagliari,09131,Sant'Alenixedda
+118006,Cagliari,09131,Terramàini - Is Bingias
+118006,Cagliari,09134,Monteleone - Santa Rosalia
+118006,Cagliari,09134,Barracca Manna
+118006,Cagliari,09134,Terramàini - Is Bingias
+118006,Cagliari,09134,San Giuseppe - Santa Teresa - Parteolla
+118006,Cagliari,09134,Villa Doloretta
+118006,Cagliari,09134,Fonsarda

@@ -1,7 +1,7 @@
-COMUNIDB: ITALIAN MUNICIPALITIES DATABASE (FREE SAMPLE)
+COMUNIDB: ITALIAN MUNICIPALITIES DATABASE (BASE)
 
-Release of 5 December 2026: 559 municipalities (comuni), 649 municipality/postal code pairs,
-7 provinces, 1 regions. https://comunidb.it/en/
+Release of 5 December 2026: 20 municipalities (comuni), 384 municipality/postal code pairs,
+20 provinces, 20 regions. https://comunidb.it/en/
 
 The column names and the place names are Italian, as in the official sources. This file says what
 each column means. Sources and licences are in ATTRIBUZIONI.txt (Italian); a summary in English is
@@ -11,6 +11,9 @@ at the end of this file.
 FILES
 
 csv/          one CSV file per table: comuni, cap, province, regioni
+json/         the same tables in JSON: each file is an array of objects, one per row
+comunidb.xlsx the same tables in Excel, one sheet per table
+comunidb.sql  CREATE TABLE and INSERT statements for PostgreSQL, MySQL, MariaDB and SQLite
 
 CSV files are UTF-8 with a BOM (they open correctly in Excel) and comma-separated. Every code
 (ISTAT, cadastral, postal code, province, region) is text, so leading zeros survive: 015146, 00124.

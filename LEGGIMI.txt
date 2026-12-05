@@ -1,0 +1,21 @@
+COMUNIDB: ANTEPRIMA GRATIS (edizione del 5 dicembre 2026)
+
+I 20 comuni capoluogo di regione, una cartella per ogni piano. Ogni cartella e' il file completo di quel piano,
+nei formati di quel piano, ma solo per questi comuni. Il database intero: https://comunidb.it/
+
+Lo storico e le differenze tra aggiornamenti (Aggiornato Pro) non sono inclusi.
+L'edizione e' fissa: si rifa' il 1° gennaio di ogni anno e quando un piano guadagna una colonna.
+
+base/  (Base, 19 euro, una tantum)
+  Colonne del file Base: codice_istat, comune, codice_catastale, codice_fiscale, sigla_provincia, codice_provincia, provincia, codice_regione, regione, ripartizione, nuts3, cap, multi_cap, pec, email, indirizzo, cap_sede, sito_web
+  Inoltre: tabelle comuni, cap, province, regioni.
+
+aggiornato/  (Aggiornato, 39 euro all'anno)
+  Colonne in piu' rispetto a Base: popolazione, popolazione_data, superficie_kmq, latitudine, longitudine, patrono, patrono_festa, maschi, femmine, eta_media, quota_65_piu, popolazione_2022, altitudine_centro, residenti_centro_2021, famiglie_centro_2021, abitazioni_centro_2021, edifici_centro_2021, residenti_case_sparse_2021, famiglie_case_sparse_2021, abitazioni_case_sparse_2021, edifici_case_sparse_2021, prefisso, capoluogo_provincia, capoluogo, distanza_capoluogo_km, zona_sismica, zona_sismica_data, frane_area_p3p4_pct, frane_residenti_p3p4_pct, alluvioni_area_p2_pct, alluvioni_residenti_p2_pct, alluvioni_area_p3_pct, alluvioni_residenti_p3_pct, sindaco, sindaco_data_elezione, giunta, prossime_elezioni_anno, amministratori_data, comune_montano, comuni_montani_data, zona_climatica, gradi_giorno, riscaldamento
+  Inoltre: tabelle frazioni e localita_produttive.
+
+aggiornato-pro/  (Aggiornato Pro, 79 euro all'anno)
+  Colonne in piu' rispetto a Aggiornato: comune_litoraneo, zona_altimetrica, degurba, area_interna_snai, reddito_imponibile_medio, reddito_anno, addizionale_irpef_aliquota_effettiva_pct, addizionale_irpef_versanti, addizionale_irpef_contribuenti, addizionale_irpef_media_euro, raccolta_differenziata_pct, rifiuti_anno, stranieri_residenti, stranieri_data, cittadinanze_principali, cittadinanze_data, nati, morti, bilancio_anno, posti_letto, esercizi_ricettivi, arrivi, presenze, turismo_anno, arrivi_presenze_anno, censimento_2001, censimento_2011, censimento_2021
+  Inoltre: tabelle cap_vie (CAP per via) e cap_zone (quartieri e zone per CAP), formato Parquet, confini.geojson.
+
+Fonti e licenze: ATTRIBUZIONI.txt in ogni cartella.

@@ -1,0 +1,21 @@
+﻿codice_regione,regione,ripartizione,province,comuni
+01,Piemonte,Nord-ovest,8,1180
+02,Valle d'Aosta/Vallée d'Aoste,Nord-ovest,1,74
+03,Lombardia,Nord-ovest,12,1501
+04,Trentino-Alto Adige/Südtirol,Nord-est,2,282
+05,Veneto,Nord-est,7,559
+06,Friuli-Venezia Giulia,Nord-est,4,215
+07,Liguria,Nord-ovest,4,234
+08,Emilia-Romagna,Nord-est,9,330
+09,Toscana,Centro,10,273
+10,Umbria,Centro,2,92
+11,Marche,Centro,5,225
+12,Lazio,Centro,5,378
+13,Abruzzo,Sud,4,305
+14,Molise,Sud,2,136
+15,Campania,Sud,5,550
+16,Puglia,Sud,6,257
+17,Basilicata,Sud,2,131
+18,Calabria,Sud,5,404
+19,Sicilia,Isole,9,391
+20,Sardegna,Isole,8,377
