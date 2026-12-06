@@ -6,7 +6,7 @@ I **20 comuni capoluogo di regione** con i dati di ogni piano di [comunidb](http
 ogni piano**, ciascuna il file di quel piano (CAP, PEC, codici ISTAT, catastali e fiscali, e nei piani superiori
 popolazione, coordinate, frazioni e le altre colonne) solo per questi comuni, senza lo storico e le differenze tra aggiornamenti di Aggiornato Pro. Così vedi i dati reali prima di comprare.
 
-Edizione del **5 dicembre 2026**. L'edizione è fissa: si rifà il 1° gennaio di ogni anno e quando un piano guadagna una
+Edizione del **6 dicembre 2026**. L'edizione è fissa: si rifà il 1° gennaio di ogni anno e quando un piano guadagna una
 colonna.
 
 **Tutta Italia (7.894 comuni) in CSV, Excel (XLSX), JSON e SQL: [comunidb.it/database-comuni-italiani](https://comunidb.it/database-comuni-italiani) · [English: comunidb.it/en](https://comunidb.it/en/).**
@@ -17,7 +17,7 @@ colonna.
 |---|---|---|---|
 | `base/` | Base | 18 | 19 euro, una tantum |
 | `aggiornato/` | Aggiornato | 61 | 39 euro all'anno |
-| `aggiornato-pro/` | Aggiornato Pro | 89 | 79 euro all'anno |
+| `aggiornato-pro/` | Aggiornato Pro | 102 | 79 euro all'anno |
 
 Ogni cartella ha i file nei formati del suo piano (CSV, JSON, Excel e SQL; in Aggiornato Pro anche i confini GeoJSON),
 `ATTRIBUZIONI.txt` con fonti e licenze e `README-EN.txt` con il significato di ogni colonna. `LEGGIMI.txt` (e `README.txt`
@@ -46,7 +46,7 @@ Each folder is the file of a [comunidb](https://comunidb.it/en/) plan (postal co
 codes, and in the higher plans population, coordinates, frazioni and more columns), for these municipalities only and without the history and release diffs of Aggiornato Pro, so you
 see real data before you buy.
 
-Edition of **5 December 2026**, fixed: rebuilt on 1 January of every year and whenever a plan gains a column.
+Edition of **6 December 2026**, fixed: rebuilt on 1 January of every year and whenever a plan gains a column.
 
 **All of Italy (7,894 municipalities) in CSV, Excel (XLSX), JSON and SQL: [comunidb.it/en](https://comunidb.it/en/).**
 
@@ -56,7 +56,7 @@ Edition of **5 December 2026**, fixed: rebuilt on 1 January of every year and wh
 |---|---|---|---|
 | `base/` | Base | 18 | 19 euro, one-off |
 | `aggiornato/` | Aggiornato | 61 | 39 euro a year |
-| `aggiornato-pro/` | Aggiornato Pro | 89 | 79 euro a year |
+| `aggiornato-pro/` | Aggiornato Pro | 102 | 79 euro a year |
 
 Every folder holds the files in its plan's formats (CSV, JSON, Excel and SQL; Aggiornato Pro adds GeoJSON boundaries),
 `ATTRIBUZIONI.txt` (sources and licences, Italian) and `README-EN.txt` describing every column in English. CSV files are UTF-8

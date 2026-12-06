@@ -4074,7 +4074,7 @@
 015146,Via Alfonso Corti,20133,10
 015146,Via Alfonso Cossa,20138,25
 015146,Via Alfonso Lamarmora,20122,48
-015146,Via Alfredo Albertini,20154,5
+015146,Via Alfredo Albertini,20154,7
 015146,Via Alfredo Campanini,20124,4
 015146,Via Alfredo Cappellini,20124,23
 015146,Via Alfredo Catalani,20131,36
@@ -4100,7 +4100,7 @@
 015146,Via Amerigo Vespucci,20124,12
 015146,Via Amero Cagnoni,20146,3
 015146,Via Amilcare Bonomi,20158,1
-015146,Via Aminto Caretto,20124,4
+015146,Via Aminto Caretto,20124,5
 015146,Via Ampola,20139,12
 015146,Via Anacreonte,20132,4
 015146,Via Anco Marzio,20123,6
@@ -4447,13 +4447,14 @@
 015146,Via Carlo Goldoni,20129,31
 015146,Via Carlo Goldoni,20133,3
 015146,Via Carlo Gomes,20124,7
-015146,Via Carlo Ilarione Petitti,20149,2
+015146,Via Carlo Ilarione Petitti,20149,5
 015146,Via Carlo Imbonati,20159,9
 015146,Via Carlo Linati,20128,5
 015146,Via Carlo Linneo,20145,2
 015146,Via Carlo Maderno,20136,4
 015146,Via Carlo Maria Maggi,20154,12
 015146,Via Carlo Maria Martini,20122,4
+015146,Via Carlo Marochetti,20129,2
 015146,Via Carlo Marochetti,20139,3
 015146,Via Carlo Marx,20153,5
 015146,Via Carlo Matteucci,20129,1
@@ -4566,7 +4567,7 @@
 015146,Via Collecchio,20148,1
 015146,Via Collodi,20123,3
 015146,Via Colonnetta,20122,4
-015146,Via Coluccio Salutati,20144,12
+015146,Via Coluccio Salutati,20144,16
 015146,Via Comacchio,20139,1
 015146,Via Comasina,20161,1
 015146,Via Comelico,20135,3
@@ -4846,7 +4847,7 @@
 015146,Via Filippo Turati,20121,52
 015146,Via Filodrammatici,20121,9
 015146,Via Finanzieri d'Italia,20162,1
-015146,Via Fiori Chiari,20121,49
+015146,Via Fiori Chiari,20121,50
 015146,Via Fiori Oscuri,20121,14
 015146,Via Fiuggi,20159,10
 015146,Via Flavio Andò,20156,4
@@ -5102,7 +5103,7 @@
 015146,Via Giovanni Battista Piranesi,20137,9
 015146,Via Giovanni Battista Pirelli,20124,25
 015146,Via Giovanni Battista Ramusio,20141,3
-015146,Via Giovanni Battista Sammartini,20125,80
+015146,Via Giovanni Battista Sammartini,20125,81
 015146,Via Giovanni Battista Soresina,20144,15
 015146,Via Giovanni Battista Torti,20123,3
 015146,Via Giovanni Battista Varè,20158,6
@@ -5755,7 +5756,7 @@
 015146,Via Paolo Frisi,20129,2
 015146,Via Paolo Gerolamo Biumi,20128,24
 015146,Via Paolo Giacometti,20126,3
-015146,Via Paolo Giovio,20144,25
+015146,Via Paolo Giovio,20144,31
 015146,Via Paolo Lomazzo,20154,46
 015146,Via Paolo Mantegazza,20156,6
 015146,Via Paolo Marchiondi,20122,3
@@ -5862,7 +5863,7 @@
 015146,Via Pinerolo,20151,1
 015146,Via Pinturicchio,20133,9
 015146,Via Pio II,20153,1
-015146,Via Pio Quarto,20123,2
+015146,Via Pio Quarto,20123,3
 015146,Via Pio Secondo,20153,2
 015146,Via Pioppette,20123,4
 015146,Via Pisanello,20146,17
@@ -5998,7 +5999,7 @@
 015146,Via Rosa Luxemburg,20158,1
 015146,Via Rosa Massara de Capitani,20158,1
 015146,Via Rosa Vergani Marelli,20146,7
-015146,Via Rosolino Pilo,20129,4
+015146,Via Rosolino Pilo,20129,5
 015146,Via Rovato,20132,13
 015146,Via Rovello,20121,40
 015146,Via Rovereto,20127,15
@@ -6143,7 +6144,7 @@
 015146,Via Sassoferrato,20135,2
 015146,Via Saverio Altamura,20148,4
 015146,Via Saverio Mercadante,20124,11
-015146,Via Savona,20144,197
+015146,Via Savona,20144,196
 015146,Via Scaldasole,20123,19
 015146,Via Scaldasole,20136,1
 015146,Via Scipio Slataper,20125,14
@@ -12512,7 +12513,7 @@
 048017,Via Pienza,50142,39
 048017,Via Pier Antonio Micheli,50121,1
 048017,Via Piero Cironi,50134,1
-048017,Via Pietrapiana,50121,2
+048017,Via Pietrapiana,50121,3
 048017,Via Pietrapiana,50122,1
 048017,Via Pietro Carnesecchi,50131,1
 048017,Via Pietro Carnesecchi,50137,1
@@ -13302,8 +13303,6 @@
 058091,Borgo Pio,00193,27
 058091,Borgo Santo Spirito,00193,25
 058091,Campo de' Fiori,00186,3
-058091,Capo Spartivento,00122,6
-058091,Capo di Gallo,00122,6
 058091,Circonvallazione Appia,00179,8
 058091,Circonvallazione Appia,00183,48
 058091,Circonvallazione Casilina,00176,82
@@ -13498,6 +13497,7 @@
 058091,Lungomare Lutazio Catulo,00122,4
 058091,Lungomare Paolo Toscanelli,00121,17
 058091,Lungomare Paolo Toscanelli,00122,8
+058091,Lungomare duca degli Abruzzi,00121,1
 058091,Lungotevere Arnaldo da Brescia,00196,6
 058091,Lungotevere Aventino,00153,3
 058091,Lungotevere Castello,00193,1
@@ -14514,19 +14514,21 @@
 058091,Via Capizzi,00132,16
 058091,Via Capo Bonifati,00122,43
 058091,Via Capo Carbonara,00122,11
-058091,Via Capo Dell'argentiera,00122,7
+058091,Via Capo Dell'argentiera,00122,6
+058091,Via Capo Di Gallo,00122,6
 058091,Via Capo Linaro,00122,10
 058091,Via Capo Mannu,00122,22
 058091,Via Capo Passero,00122,2
 058091,Via Capo Poro,00122,23
 058091,Via Capo Rizzuto,00122,18
 058091,Via Capo Scalea,00122,19
-058091,Via Capo Spartivento,00122,20
+058091,Via Capo Spartivento,00122,26
 058091,Via Capo Sperone,00122,5
 058091,Via Capo Tindari,00122,21
 058091,Via Capo Zafferano,00122,21
 058091,Via Capo d'Africa,00184,3
 058091,Via Capo d'Orlando,00132,4
+058091,Via Capo dell'Argentiera,00122,1
 058091,Via Capo delle Armi,00122,4
 058091,Via Capo delle Colonne,00122,9
 058091,Via Capo di Ferro,00186,1
@@ -14806,6 +14808,7 @@
 058091,Via Dario Niccodemi,00137,4
 058091,Via Decio Azzolino,00144,1
 058091,Via Decio Azzolino,00168,2
+058091,Via Decio Filipponi,00136,1
 058091,Via Decollatura,00118,29
 058091,Via Dei Lucilii,00122,28
 058091,Via Dei Palischermi,00122,4
@@ -15203,8 +15206,7 @@
 058091,Via Galeazzo Sommi Picenardi,00123,1
 058091,Via Galilei,00185,1
 058091,Via Gallarate,00182,8
-058091,Via Galli Della Mantica,00122,13
-058091,Via Galli della Mantica,00122,1
+058091,Via Galli della Mantica,00122,14
 058091,Via Gallia,00183,63
 058091,Via Galvani,00153,13
 058091,Via Gargano,00141,2
@@ -16288,13 +16290,12 @@
 058091,Via Raffaele Balestra,00152,2
 058091,Via Raffaele Battistini,00151,13
 058091,Via Raffaele Costi,00155,31
-058091,Via Raffaele De Cosa,00122,1
+058091,Via Raffaele De Cosa,00122,2
 058091,Via Raffaele Garofalo,00173,85
 058091,Via Raffaele Paolucci,00152,5
 058091,Via Raffaele Persichetti,00153,1
 058091,Via Raffaele Rossetti,00136,1
 058091,Via Raffaele de Cesare,00179,16
-058091,"Via Raffaele de Cosa,",00122,1
 058091,Via Raffaella La Crociera,00133,17
 058091,Via Raffaello Giovagnoli,00152,1
 058091,Via Raffaello Nasini,00156,1

@@ -30,5 +30,8 @@ Questo archivio è costruito ogni mese a partire da fonti pubbliche. Le fonti e 
   licenza ODbL: chi le riceve può ridistribuirle alle condizioni della ODbL.
 - Wikidata: santo patrono, giorno della festa e prefisso telefonico. Licenza CC0 1.0.
   https://www.wikidata.org
+- ISTAT, Popolazione residente dei Comuni. Censimenti dal 1861 al 1991 (1994): popolazione ai censimenti dal 1861
+  al 1991 ai confini del 20 ottobre 1991. Nota del volume: «Si autorizza la riproduzione, la diffusione e
+  l'utilizzazione del contenuto del volume. Si ringrazia per la citazione della fonte.»
 
 I dati sono forniti così come sono, senza garanzia di completezza o esattezza.

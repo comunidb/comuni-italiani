@@ -1,4 +1,4 @@
-COMUNIDB: ANTEPRIMA GRATIS (edizione del 5 dicembre 2026)
+COMUNIDB: ANTEPRIMA GRATIS (edizione del 6 dicembre 2026)
 
 I 20 comuni capoluogo di regione, una cartella per ogni piano. Ogni cartella e' il file completo di quel piano,
 nei formati di quel piano, ma solo per questi comuni. Il database intero: https://comunidb.it/
@@ -15,7 +15,7 @@ aggiornato/  (Aggiornato, 39 euro all'anno)
   Inoltre: tabelle frazioni e localita_produttive.
 
 aggiornato-pro/  (Aggiornato Pro, 79 euro all'anno)
-  Colonne in piu' rispetto a Aggiornato: comune_litoraneo, zona_altimetrica, degurba, area_interna_snai, reddito_imponibile_medio, reddito_anno, addizionale_irpef_aliquota_effettiva_pct, addizionale_irpef_versanti, addizionale_irpef_contribuenti, addizionale_irpef_media_euro, raccolta_differenziata_pct, rifiuti_anno, stranieri_residenti, stranieri_data, cittadinanze_principali, cittadinanze_data, nati, morti, bilancio_anno, posti_letto, esercizi_ricettivi, arrivi, presenze, turismo_anno, arrivi_presenze_anno, censimento_2001, censimento_2011, censimento_2021
+  Colonne in piu' rispetto a Aggiornato: comune_litoraneo, zona_altimetrica, degurba, area_interna_snai, reddito_imponibile_medio, reddito_anno, addizionale_irpef_aliquota_effettiva_pct, addizionale_irpef_versanti, addizionale_irpef_contribuenti, addizionale_irpef_media_euro, raccolta_differenziata_pct, rifiuti_anno, stranieri_residenti, stranieri_data, cittadinanze_principali, cittadinanze_data, nati, morti, bilancio_anno, posti_letto, esercizi_ricettivi, arrivi, presenze, turismo_anno, arrivi_presenze_anno, censimento_2001, censimento_2011, censimento_2021, censimento_1861, censimento_1871, censimento_1881, censimento_1901, censimento_1911, censimento_1921, censimento_1931, censimento_1936, censimento_1951, censimento_1961, censimento_1971, censimento_1981, censimento_1991
   Inoltre: tabelle cap_vie (CAP per via) e cap_zone (quartieri e zone per CAP), formato Parquet, confini.geojson.
 
 Fonti e licenze: ATTRIBUZIONI.txt in ogni cartella.

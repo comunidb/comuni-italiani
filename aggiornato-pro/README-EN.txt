@@ -1,6 +1,6 @@
 COMUNIDB: ITALIAN MUNICIPALITIES DATABASE (AGGIORNATO PRO)
 
-Release of 5 December 2026: 20 municipalities (comuni), 384 municipality/postal code pairs,
+Release of 6 December 2026: 20 municipalities (comuni), 384 municipality/postal code pairs,
 20 provinces, 20 regions. https://comunidb.it/en/
 
 The column names and the place names are Italian, as in the official sources. This file says what
@@ -112,6 +112,19 @@ censimento_2021                            Resident population of the permanent 
 zona_climatica                             Climate zone of the comune, A (mildest) to F (coldest), from DPR 412/1993 Allegato A and its amending decrees; empty where the comune has no single row to take: it was formed by a merger or an incorporation and no decree dated after that names it, or it was formed after 1993 and no decree names it
 gradi_giorno                               Degree days of the comune (DPR 412/1993). The climate zone usually follows it (up to 600 zone A, up to 900 B, up to 1,400 C, up to 2,100 D, up to 3,000 E, above 3,000 F), but the published zone is the one given: a few comuni are placed in another zone by the Allegato or a decree (Cunico, Vito d'Asio)
 riscaldamento                              Heating limits of the climate zone (DPR 74/2013 art. 4): the dates of the heating season and the hours a day, or no limit for zone F
+censimento_1861                            Resident population at the 1861 census, from ISTAT's census volumes, summed over the comuni that form today's comune; empty where no single count exists
+censimento_1871                            Resident population at the 1871 census, from ISTAT's census volumes, summed over the comuni that form today's comune; empty where no single count exists
+censimento_1881                            Resident population at the 1881 census, from ISTAT's census volumes, summed over the comuni that form today's comune; empty where no single count exists
+censimento_1901                            Resident population at the 1901 census, from ISTAT's census volumes, summed over the comuni that form today's comune; empty where no single count exists
+censimento_1911                            Resident population at the 1911 census, from ISTAT's census volumes, summed over the comuni that form today's comune; empty where no single count exists
+censimento_1921                            Resident population at the 1921 census, from ISTAT's census volumes, summed over the comuni that form today's comune; empty where no single count exists
+censimento_1931                            Resident population at the 1931 census, from ISTAT's census volumes, summed over the comuni that form today's comune; empty where no single count exists
+censimento_1936                            Resident population at the 1936 census, from ISTAT's census volumes, summed over the comuni that form today's comune; empty where no single count exists
+censimento_1951                            Resident population at the 1951 census, from ISTAT's census volumes, summed over the comuni that form today's comune; empty where no single count exists
+censimento_1961                            Resident population at the 1961 census, from ISTAT's census volumes, summed over the comuni that form today's comune; empty where no single count exists
+censimento_1971                            Resident population at the 1971 census, from ISTAT's census volumes, summed over the comuni that form today's comune; empty where no single count exists
+censimento_1981                            Resident population at the 1981 census, from ISTAT's census volumes, summed over the comuni that form today's comune; empty where no single count exists
+censimento_1991                            Resident population at the 1991 census, from ISTAT's census volumes, summed over the comuni that form today's comune; empty where no single count exists
 
 
 TABLE cap: one row per municipality and postal code
@@ -178,10 +191,12 @@ comune                                     Municipality name
 SOURCES AND LICENCES (summary of ATTRIBUZIONI.txt)
 
 ISTAT and IndicePA and Dipartimento della Protezione Civile and ISPRA and Ministero dell'Interno
-data: CC BY 4.0. MEF, Dipartimento delle Finanze (average taxable income): CC BY 3.0 IT. Presidenza
-del Consiglio dei ministri, Dipartimento per gli affari regionali (list of mountain comuni, DPCM
-121/2026): official act. Presidenza della Repubblica (climate zone, degree days and heating limits,
-DPR 412/1993 and DPR 74/2013): official acts. Wikidata (patron saint, feast day, telephone prefix):
-CC0 1.0. Tables derived from OpenStreetMap (tables cap, cap_vie, cap_zone): (c) OpenStreetMap
+data: CC BY 4.0. MEF, Dipartimento delle Finanze (average taxable income): CC BY 3.0 IT. ISTAT,
+Popolazione residente dei Comuni. Censimenti dal 1861 al 1991 (1994), census populations 1861-1991:
+reproduction, distribution and use authorised by the volume's own notice. Presidenza del Consiglio
+dei ministri, Dipartimento per gli affari regionali (list of mountain comuni, DPCM 121/2026):
+official act. Presidenza della Repubblica (climate zone, degree days and heating limits, DPR
+412/1993 and DPR 74/2013): official acts. Wikidata (patron saint, feast day, telephone prefix): CC0
+1.0. Tables derived from OpenStreetMap (tables cap, cap_vie, cap_zone): (c) OpenStreetMap
 contributors, ODbL 1.0; they stay under the ODbL when redistributed. Provided as is, without
 warranty of completeness or accuracy.

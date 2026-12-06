@@ -89,29 +89,42 @@ CREATE TABLE comuni (
   censimento_2021 INTEGER,
   zona_climatica TEXT,
   gradi_giorno INTEGER,
-  riscaldamento TEXT
+  riscaldamento TEXT,
+  censimento_1861 INTEGER,
+  censimento_1871 INTEGER,
+  censimento_1881 INTEGER,
+  censimento_1901 INTEGER,
+  censimento_1911 INTEGER,
+  censimento_1921 INTEGER,
+  censimento_1931 INTEGER,
+  censimento_1936 INTEGER,
+  censimento_1951 INTEGER,
+  censimento_1961 INTEGER,
+  censimento_1971 INTEGER,
+  censimento_1981 INTEGER,
+  censimento_1991 INTEGER
 );
-INSERT INTO comuni (codice_istat, comune, codice_catastale, codice_fiscale, sigla_provincia, codice_provincia, provincia, codice_regione, regione, ripartizione, nuts3, cap, multi_cap, pec, email, indirizzo, cap_sede, sito_web, popolazione, popolazione_data, superficie_kmq, latitudine, longitudine, patrono, patrono_festa, maschi, femmine, eta_media, quota_65_piu, popolazione_2022, altitudine_centro, residenti_centro_2021, famiglie_centro_2021, abitazioni_centro_2021, edifici_centro_2021, residenti_case_sparse_2021, famiglie_case_sparse_2021, abitazioni_case_sparse_2021, edifici_case_sparse_2021, prefisso, capoluogo_provincia, capoluogo, distanza_capoluogo_km, comune_litoraneo, zona_altimetrica, degurba, area_interna_snai, zona_sismica, zona_sismica_data, frane_area_p3p4_pct, frane_residenti_p3p4_pct, alluvioni_area_p2_pct, alluvioni_residenti_p2_pct, alluvioni_area_p3_pct, alluvioni_residenti_p3_pct, reddito_imponibile_medio, reddito_anno, addizionale_irpef_aliquota_effettiva_pct, addizionale_irpef_versanti, addizionale_irpef_contribuenti, addizionale_irpef_media_euro, raccolta_differenziata_pct, rifiuti_anno, stranieri_residenti, stranieri_data, cittadinanze_principali, cittadinanze_data, nati, morti, bilancio_anno, sindaco, sindaco_data_elezione, giunta, prossime_elezioni_anno, amministratori_data, posti_letto, esercizi_ricettivi, arrivi, presenze, turismo_anno, arrivi_presenze_anno, comune_montano, comuni_montani_data, censimento_2001, censimento_2011, censimento_2021, zona_climatica, gradi_giorno, riscaldamento) VALUES
-('001272', 'Torino', 'L219', '00514490010', 'TO', '201', 'Torino', '01', 'Piemonte', 'Nord-ovest', 'ITC11', '10121,10122,10123,10124,10125,10126,10127,10128,10129,10131,10132,10133,10134,10135,10136,10137,10138,10139,10141,10142,10143,10144,10145,10146,10147,10148,10149,10151,10152,10153,10154,10155,10156', 1, 'protocollogenerale@cert.comune.torino.it', '', 'Piazza Palazzo Di Citta'' 1', '10138', 'www.comune.torino.it', 855654, '2026-01-01', 130.03, 45.071832, 7.678007, 'Giovanni Battista; Madonna della Consolazione', '24 giugno', 414118, 441536, 47.8, 26.1, 848748, 239, 846567, 432586, 501507, 35793, 812, 287, 364, 210, '011', 1, 'Torino', 0, 0, 'Pianura', 1, 'A', '3', '2025-05-31', 1.2, 0.1, 7.8, 2.1, 3.6, 0.2, 28860, '2024', 0.88, 456224, 510841, 327, 57.4, '2024', 139250, '2026-01-01', 'Romania 40069,Marocco 14717,Perù 8245,Cina 7552,Egitto 6602', '2025-01-01', 5212, 10220, '2025 (dati provvisori)', 'STEFANO LO RUSSO', '2021-10-03', 'DOMENICO CARRETTA, Assessore,PAOLO CHIAVARINO, Assessore,MICHELA FAVARO, Assessore,CHIARA FOGLIETTA, Assessore,PAOLO MAZZOLENI, Assessore,GABRIELLA NARDELLI, Assessore,MARCO PORCEDDA, Assessore,ROSANNA PURCHIA, Assessore,JACOPO ROSATELLI, Assessore,CARLOTTA SALERNO, Assessore,FRANCESCO TRESSO, Assessore', 2027, '2026-08-24', 51541, 8245, 1831636, 4750749, '2025', '2025', 0, '2026-02', 865263, 872367, 848748, 'E', 2617, 'Zona E: dal 15 ottobre al 15 aprile, 14 ore al giorno'),
-('007003', 'Aosta', 'A326', '00120680079', 'AO', '007', 'Valle d''Aosta/Vallée d''Aoste', '02', 'Valle d''Aosta/Vallée d''Aoste', 'Nord-ovest', 'ITC20', '11100', 0, 'protocollo@pec.comune.aosta.it', '', 'Piazza Chanoux, 1', '11100', 'www.comune.aosta.it', 33127, '2026-01-01', 21.4, 45.749486, 7.301287, 'Grato di Aosta', '7 settembre', 15694, 17433, 49.1, 29.0, 33223, 583, 31312, 15646, 19615, 2800, 261, 109, 214, 140, '0165', 1, 'Aosta', 0, 0, 'Montagna interna', 2, 'A', '3', '2025-05-31', 15.5, 1.1, 5.6, 1.5, 4.3, 0.9, 27273, '2024', 0.48, 19858, 22132, 164, 78.6, '2024', 3097, '2026-01-01', 'Romania 670,Marocco 484,Albania 291,Cina 189,Ucraina 174', '2025-01-01', 157, 421, '2025 (dati provvisori)', 'RAFFAELE ROCCO', '2025-09-28', 'CORRADO COMETTO, Assessore,MARCO GHELLER, Assessore,CECILIA LAZZAROTTO, Assessore,SIMONETTA SALERNO, Assessore,ALINA SAPINET, Assessore,LUCA TONINO, Assessore', NULL, '2026-08-24', 4078, 676, 155032, 326674, '2025', '2025', 1, '2026-02', 34062, 34102, 33223, 'E', 2850, 'Zona E: dal 15 ottobre al 15 aprile, 14 ore al giorno'),
-('010025', 'Genova', 'D969', '00856930102', 'GE', '210', 'Genova', '07', 'Liguria', 'Nord-ovest', 'ITC33', '16121,16122,16123,16124,16125,16126,16127,16128,16129,16131,16132,16133,16134,16135,16136,16137,16138,16139,16141,16142,16143,16144,16145,16146,16147,16148,16149,16151,16152,16153,16154,16155,16156,16157,16158,16159,16161,16162,16163,16164,16165,16166,16167', 1, 'comunegenova@postemailcertificata.it', '', 'Via Garibaldi, 9', '16124', 'https://www.comune.genova.it', 566247, '2026-01-01', 239.93, 44.441392, 8.893078, 'Giovanni Battista', '24 giugno', 272950, 293297, 49.3, 28.9, 561203, 19, 551688, 284431, 321348, 37721, 6565, 3284, 4558, 2016, '010', 1, 'Genova', 0, 1, 'Montagna litoranea', 1, 'A', '3', '2025-05-31', 31.2, 5.4, 3.8, 13.3, 2.7, 8.3, 26834, '2024', 0.98, 309160, 380897, 366, 49.8, '2024', 72103, '2026-01-01', 'Ecuador 10404,Albania 7021,Romania 5607,Marocco 5455,Bangladesh 5011', '2025-01-01', 3349, 7748, '2025 (dati provvisori)', 'SILVIA SALIS', '2025-05-25', 'TIZIANA BEGHIN, Assessore,RITA BRUZZONE, Assessore,FRANCESCA COPPOLA, Assessore,MASSIMO FERRANTE, Assessore,CRISTINA LODI, Assessore,GIACOMO MONTANARI, Assessore,DAVIDE PATRONE, Assessore,SILVIA PERICU, Assessore,EMILIO ROBOTTI, Assessore,ALESSANDRO LUIGI TERRILE, Assessore,ARIANNA VISCOGLIOSI, Assessore', 2030, '2026-08-24', 30170, 4807, 1061221, 2285375, '2025', '2025', 0, '2026-02', 610307, 586180, 561203, 'D', 1435, 'Zona D: dal 1 novembre al 15 aprile, 12 ore al giorno'),
-('015146', 'Milano', 'F205', '01199250158', 'MI', '215', 'Milano', '03', 'Lombardia', 'Nord-ovest', 'ITC4C', '20121,20122,20123,20124,20125,20126,20127,20128,20129,20131,20132,20133,20134,20135,20136,20137,20138,20139,20141,20142,20143,20144,20145,20146,20147,20148,20149,20151,20152,20153,20154,20155,20156,20157,20158,20159,20161,20162', 1, 'protocollo@postacert.comune.milano.it', 'protocollo@comune.milano.it', 'Piazza Della Scala, 2', '20121', 'www.comune.milano.it', 1362863, '2026-01-01', 181.17, 45.468408, 9.173046, 'Sant''Ambrogio', NULL, 663800, 699063, 46.2, 22.7, 1349930, 122, 1343289, 717725, 807105, 45430, 710, 310, 471, 109, '02', 1, 'Milano', 0, 0, 'Pianura', 1, 'A', '3', '2025-05-31', 0.0, 0.0, 6.8, 4.8, 2.5, 2.4, 40237, '2024', 0.72, 564440, 831899, 489, 63.3, '2024', 267986, '2026-01-01', 'Egitto 41346,Filippine 34249,Cina 33780,Perù 16324,Sri Lanka 14588', '2025-01-01', 9297, 13639, '2025 (dati provvisori)', 'GIUSEPPE SALA', '2021-10-03', 'LAMBERTO NICOLA GIORGIO BERTOLE'', Assessore,FABIO BOTTERO, Assessore,ALESSIA CAPPELLO, Assessore,ARIANNA MARIA CENSI, Assessore,EMMANUEL CONTE, Assessore,ELENA EVA MARIA GRANDI, Assessore,MARCO PIETRO GRANELLI, Assessore,MARCO MAZZEI, Assessore,MARTINA RIVA, Assessore,GAIA ROMANI, Assessore,TOMMASO SACCHI, Assessore,ANNA SCAVUZZO, Assessore', 2027, '2026-08-24', 185488, 30485, 7640762, 17748326, '2025', '2025', 0, '2026-02', 1256211, 1242123, 1349930, 'E', 2404, 'Zona E: dal 15 ottobre al 15 aprile, 14 ore al giorno'),
-('022205', 'Trento', 'L378', '00355870221', 'TN', '022', 'Trento', '04', 'Trentino-Alto Adige/Südtirol', 'Nord-est', 'ITH20', '38121,38122,38123', 1, 'protocollo@pec.comune.trento.it', '', 'Via Belenzani, 19', '38122', 'www.comune.trento.it', 119359, '2026-01-01', 157.76, 46.061342, 11.110764, 'Vigilio di Trento', '26 giugno', 58481, 60878, 46.3, 24.9, 117847, 194, 82756, 39190, 47070, 7517, 3601, 1482, 1931, 978, '0461', 1, 'Trento', 0, 0, 'Montagna interna', 1, 'A', '3', '2025-05-31', 14.2, 1.0, 13.1, 22.5, 0.0, 0.0, 28841, '2024', 0.01, 1593, 77555, 218, 83.3, '2024', 14286, '2026-01-01', 'Romania 2046,Pakistan 1459,Albania 1092,Ucraina 1007,Marocco 886', '2025-01-01', 849, 1117, '2025 (dati provvisori)', 'FRANCO IANESELLI', '2025-05-04', 'MONICA BAGGIA, Assessore,ELISABETTA BOZZARELLI, Assessore,MICHELE BRUGNARA, Assessore,GIULIA CASONATO, Assessore,ANDREAS FERNANDEZ, Assessore,GIANNA FRIZZERA, Assessore,FRANCO IANESELLI, Assessore,ALBERTO PEDROTTI, Assessore', 2030, '2026-08-24', 9079, 746, 515586, 1367821, '2025', '2025', 1, '2026-02', 104946, 114198, 117847, 'F', 3001, 'Zona F: nessun limite di periodo né di ore giornaliere'),
-('027042', 'Venezia', 'L736', '00339370272', 'VE', '227', 'Venezia', '05', 'Veneto', 'Nord-est', 'ITH35', '30012,30030,30121,30122,30123,30124,30125,30126,30131,30132,30133,30135,30141,30142,30170,30171,30172,30173,30174,30175,30176', 1, 'protocolloinformatico@pec.comune.venezia.it', '', 'San Marco, 4136', '30100', 'www.comune.venezia.it', 249385, '2026-01-01', 418.56, 45.466922, 12.345931, 'Marco', '25 aprile', 121434, 127951, 49.2, 28.7, 251944, 2, 44660, 24578, 38601, 7581, 6041, 2586, 3085, 1892, '041', 1, 'Venezia', 0, 1, 'Pianura', 1, 'A', '3', '2025-05-31', 0.0, 0.0, 4.6, 24.7, 4.5, 24.3, 27108, '2024', 0.78, 148579, 162178, 261, 63.7, '2024', 41962, '2026-01-01', 'Bangladesh 9483,Romania 6271,Cina 3837,Moldova 2706,Ucraina 2537', '2025-01-01', 1409, 3345, '2025 (dati provvisori)', 'SIMONE VENTURINI', '2026-05-24', 'RICCARDO BRUNELLO, Assessore,MAIKA CANTON, Assessore,SEBASTIANO COSTALONGA, Assessore,ERMELINDA DAMIANO, Assessore,PAOLINO D''ANNA, Assessore,SILVIA PERUZZO MEGGETTO, Assessore,PAOLO ROMOR, Assessore,ALESSANDRO SCARPA, Assessore,FRANCESCA ZACCARIOTTO, Assessore,MICHELE ZUIN, Assessore', 2031, '2026-08-24', 91556, 10853, 5858665, 12925741, '2025', '2025', 0, '2026-02', 271073, 261362, 251944, 'E', 2345, 'Zona E: dal 15 ottobre al 15 aprile, 14 ore al giorno'),
-('032006', 'Trieste', 'L424', '00210240321', 'TS', '032', 'Trieste', '06', 'Friuli-Venezia Giulia', 'Nord-est', 'ITH44', '34121,34122,34123,34124,34125,34126,34127,34128,34129,34131,34132,34133,34134,34135,34136,34137,34138,34139,34141,34142,34143,34144,34145,34146,34147,34148,34149,34151', 1, 'comune.trieste@certgov.fvg.it', '', 'Piazza Dell''Unita'' D''Italia, 4', '34121', 'www.comune.trieste.it', 198622, '2026-01-01', 85.05, 45.663765, 13.798725, 'Giusto di Trieste', '2 novembre', 95985, 102637, 49.2, 28.6, 199015, 2, 184067, 98298, 117241, 18378, 313, 154, 225, 182, '040', 1, 'Trieste', 0, 1, 'Collina litoranea', 1, 'A', '3', '2025-05-31', 0.6, 0.3, 0.5, 0.3, 0.2, 0.1, 27438, '2024', 0.77, 114796, 130700, 272, 47.9, '2024', 25444, '2026-01-01', 'Serbia 3547,Romania 3044,Kosovo 2031,Ucraina 1339,Pakistan 1336', '2025-01-01', 1199, 2673, '2025 (dati provvisori)', 'ROBERTO DIPIAZZA', '2021-10-03', 'STEFANO AVIAN, Assessore,MICHELE BABUDER, Assessore,EVEREST BERTOLI, Assessore,MAURIZIO DE BLASIO, Assessore,CATERINA DE GAVARDO, Assessore,ELISA LODI, Assessore,GIORGIO ROSSI, Assessore,SANDRA SAVINO, Assessore,MASSIMO TOGNOLLI, Assessore,SERENA TONEL, Assessore', 2027, '2026-08-24', 15808, 1992, 674246, 1665429, '2025', '2025', 0, '2026-02', 211184, 202123, 199015, 'E', 2102, 'Zona E: dal 15 ottobre al 15 aprile, 14 ore al giorno'),
-('037006', 'Bologna', 'A944', '01232710374', 'BO', '237', 'Bologna', '08', 'Emilia-Romagna', 'Nord-est', 'ITH55', '40121,40122,40123,40124,40125,40126,40127,40128,40129,40131,40132,40133,40134,40135,40136,40137,40138,40139,40141', 1, 'protocollogenerale@pec.comune.bologna.it', '', 'Piazza Maggiore 6', '40121', 'www.comune.bologna.it', 391473, '2026-01-01', 140.6, 44.498009, 11.333306, 'Caterina da Bologna; Petronio', NULL, 188003, 203470, 47.0, 24.6, 387842, 54, 381754, 205249, 224041, 22896, 4974, 2122, 2573, 929, '051', 1, 'Bologna', 0, 0, 'Collina interna', 1, 'A', '3', '2025-05-31', 6.7, 0.1, 57.7, 43.1, 5.9, 1.1, 31449, '2024', 0.76, 214064, 251203, 318, 72.8, '2024', 59425, '2026-01-01', 'Romania 9015,Bangladesh 4877,Filippine 4490,Pakistan 4453,Cina 4122', '2025-01-01', 2427, 4428, '2025 (dati provvisori)', 'MATTEO LEPORE', '2021-10-03', 'DANIELE ARA, Assessore,ANNA LISA BONI, Assessore,SIMONE BORSARI, Assessore,MASSIMO BUGANI, Assessore,EMILY CLANCY, Assessore,LUISA GUIDONE, Assessore,RAFFAELE LAUDANI, Assessore,ROBERTA LI CALZI, Assessore,VALENTINA ORIOLI, Assessore,LUCA RIZZO NERVO, Assessore', 2027, '2026-08-24', 36323, 5366, 2271428, 5240124, '2025', '2025', 0, '2026-02', 371217, 371337, 387842, 'E', 2259, 'Zona E: dal 15 ottobre al 15 aprile, 14 ore al giorno'),
-('042002', 'Ancona', 'A271', '00351040423', 'AN', '042', 'Ancona', '11', 'Marche', 'Centro', 'ITI32', '60121,60122,60123,60124,60125,60126,60127,60128,60129,60131', 1, 'comune.ancona@emarche.it', '', 'Piazza XXIV Maggio, 1', '60100', 'www.comune.ancona.it', 100151, '2026-01-01', 124.11, 43.572762, 13.492028, 'Ciriaco di Gerusalemme', '4 maggio', 49609, 50542, 47.9, 26.8, 98402, 16, 88534, 42732, 47444, 8086, 4322, 1841, 2806, 1677, '071', 1, 'Ancona', 0, 1, 'Collina litoranea', 1, 'A', '2', '2025-05-31', 8.4, 3.3, 1.4, 0.6, NULL, NULL, 26687, '2024', 0.79, 61303, 62260, 246, 63.5, '2024', 16360, '2026-01-01', 'Bangladesh 3075,Romania 2246,Albania 1367,Perù 1083,Filippine 671', '2025-01-01', 635, 1082, '2025 (dati provvisori)', 'DANIELE SILVETTI', '2023-05-14', 'ANTONELLA ANDREOLI, Assessore,MARCO BATTINO, Assessore,DANIELE BERARDINELLI, Assessore,ANNA MARIA BERTINI, Assessore,MANUELA CAUCCI, Assessore,ANGELO ELIANTONIO, Assessore,ORLANDA LATINI, Assessore,STEFANO TOMBOLINI, Assessore,GIOVANNI ZINNI, Assessore', 2028, '2026-08-24', 5505, 553, 224000, 490860, '2025', '2025', 0, '2026-02', 100507, 100497, 98402, 'D', 1688, 'Zona D: dal 1 novembre al 15 aprile, 12 ore al giorno'),
-('048017', 'Firenze', 'D612', '01307110484', 'FI', '248', 'Firenze', '09', 'Toscana', 'Centro', 'ITI14', '50121,50122,50123,50124,50125,50126,50127,50129,50131,50132,50133,50134,50135,50136,50137,50139,50141,50142,50143,50144,50145', 1, 'protocollo@pec.comune.fi.it', 'segreteria.urp@comune.fi.it', 'Palazzo Vecchio, Piazza Della Signoria', '50122', 'www.comune.fi.it', 361625, '2026-01-01', 102.18, 43.780129, 11.245008, 'Giovanni Battista', '24 giugno', 171535, 190090, 48.3, 26.8, 361619, 50, 353356, 181557, 201242, 38096, 3523, 1565, 2068, 987, '055', 1, 'Firenze', 0, 0, 'Collina interna', 1, 'A', '3', '2025-05-31', 9.2, 0.8, 37.3, 51.1, 6.8, 2.4, 30016, '2024', 0.18, 132899, 227510, 108, 60.7, '2024', 57735, '2026-01-01', 'Perù 6573,Romania 6045,Cina 6040,Albania 4504,Filippine 4188', '2025-01-01', 2123, 4208, '2025 (dati provvisori)', 'SARA FUNARO', '2024-06-09', 'BENEDETTA ALBANESE, Assessore,GIOVANNI BETTARINI, Assessore,CATERINA BITI, Assessore,DARIO DANTI, Assessore,PAOLA GALGANI, Assessore,ANDREA GIORGIO, Assessore,NICOLA PAULESU, Assessore,LETIZIA PERINI, Assessore,LAURA SPARAVIGNA, Assessore,JACOPO VICINI, Assessore', 2029, '2026-08-24', 131733, 19257, 4758667, 11515398, '2025', '2025', 0, '2026-02', 356118, 358079, 361619, 'D', 1821, 'Zona D: dal 1 novembre al 15 aprile, 12 ore al giorno'),
-('054039', 'Perugia', 'G478', '00163570542', 'PG', '054', 'Perugia', '10', 'Umbria', 'Centro', 'ITI21', '06070,06087,06121,06122,06123,06124,06125,06126,06127,06128,06129,06131,06132,06133,06134,06135', 1, 'comune.perugia@postacert.umbria.it', '', 'Corso Vannucci, 19', '06121', 'www.comune.perugia.it', 162384, '2026-01-01', 449.41, 43.136539, 12.395087, 'Colomba da Rieti; Costanzo di Perugia', NULL, 78351, 84033, 47.5, 26.1, 162362, 493, 68946, 34927, 42805, 8483, 10893, 4250, 6111, 3743, '075', 1, 'Perugia', 0, 0, 'Collina interna', 1, 'A', '2', '2025-05-31', 4.6, 3.1, 5.0, 2.5, 3.1, 1.2, 26446, '2024', 0.77, 87676, 99174, 263, 72.4, '2024', 21436, '2026-01-01', 'Romania 3283,Albania 1980,Marocco 1458,Ucraina 1419,Ecuador 1298', '2025-01-01', 884, 1746, '2025 (dati provvisori)', 'VITTORIA FERDINANDI', '2024-06-09', 'FABRIZIO CROCE, Assessore,DAVID GROHMANN, Assessore,MARCO PIERINI, Assessore,ALESSANDRA SARTORE, Assessore,COSTANZA SPERA, Assessore,ANDREA STAFISSO, Assessore,FRANCESCA TIZI, Assessore,PIERLUIGI VOSSI, Assessore,FRANCESCO ZUCCHERINI, Assessore', 2029, '2026-08-24', 12494, 1132, 495825, 1306109, '2025', '2025', 0, '2026-02', 149125, 162449, 162362, 'E', 2289, 'Zona E: dal 15 ottobre al 15 aprile, 14 ore al giorno'),
-('058091', 'Roma', 'H501', '02438750586', 'RM', '258', 'Roma', '12', 'Lazio', 'Centro', 'ITI43', '00040,00118,00119,00120,00121,00122,00123,00124,00125,00126,00127,00128,00131,00132,00133,00134,00135,00136,00137,00138,00139,00141,00142,00143,00144,00145,00146,00147,00148,00149,00151,00152,00153,00154,00155,00156,00157,00158,00159,00161,00162,00163,00164,00165,00166,00167,00168,00169,00171,00172,00173,00174,00175,00176,00177,00178,00179,00181,00182,00183,00184,00185,00186,00187,00188,00189,00191,00192,00193,00194,00195,00196,00197,00198,00199', 1, 'protocollo.segretariato@pec.comune.roma.it', '', 'Piazza Del Campidoglio, 1', '00186', 'www.comune.roma.it', 2745062, '2026-01-01', 1288.67, 41.885269, 12.46076, 'Paolo di Tarso; Pietro', NULL, 1307339, 1437723, 47.3, 24.4, 2749031, 20, 2396261, 1169077, 1278450, 135217, 26466, 11534, 12132, 6033, '06', 1, 'Roma', 0, 1, 'Pianura', 1, 'A', '2A-3A-3B', '2025-05-31', 0.3, 0.1, 9.1, 3.7, 6.6, 1.6, 31223, '2024', 0.87, 1359899, 1540623, 361, 48.0, '2024', 355837, '2026-01-01', 'Romania 71715,Filippine 37504,Bangladesh 35139,Cina 17613,Ucraina 15817', '2025-01-01', 15817, 28890, '2025 (dati provvisori)', 'ROBERTO GUALTIERI', '2021-10-03', 'SABRINA ALFONSI, Assessore,GIULIO BUGARINI, Assessore,BARBARA FUNARI, Assessore,MONICA LUCARELLI, Assessore,ALESSANDRO ONORATO, Assessore,EUGENIO PATANE'', Assessore,CLAUDIA PRATELLI, Assessore,SILVIA SCOZZESE, Assessore,ORNELLA SEGNALINI, Assessore,MASSIMILIANO SMERIGLIO, Assessore,MAURIZIO VELOCCIA, Assessore,ANDREA TOBIA ZEVI, Assessore', 2027, '2026-08-24', 419238, 56468, 13482329, 50383357, '2025', '2025', 0, '2026-02', 2546804, 2617175, 2749031, 'D', 1415, 'Zona D: dal 1 novembre al 15 aprile, 12 ore al giorno'),
-('063049', 'Napoli', 'F839', '80014890638', 'NA', '263', 'Napoli', '15', 'Campania', 'Sud', 'ITF33', '80041,80121,80122,80123,80124,80125,80126,80127,80128,80129,80131,80132,80133,80134,80135,80136,80137,80138,80139,80141,80142,80143,80144,80145,80146,80147', 1, 'protocollo@pec.comune.napoli.it', '', 'PALAZZO SAN GIACOMO PIAZZA MUNICIPIO', '80133', 'www.comune.napoli.it', 905050, '2026-01-01', 119.03, 40.856651, 14.239628, 'San Gennaro', '19 settembre', 436314, 468736, 45.3, 22.9, 921142, 17, 919620, 373985, 438175, 40042, 1259, 475, 656, 228, '081', 1, 'Napoli', 0, 1, 'Collina litoranea', 1, 'A', '2', '2025-05-31', 12.4, 4.6, 1.7, 0.8, 1.4, 0.6, 24332, '2024', 0.94, 305679, 366867, 340, 44.4, '2024', 64179, '2026-01-01', 'Sri Lanka 15018,Ucraina 7906,Cina 4201,Pakistan 3961,Bangladesh 2912', '2025-01-01', 6173, 9813, '2025 (dati provvisori)', 'GAETANO MANFREDI', '2021-10-03', 'TERESA ARMATO, Assessore,PIER PAOLO BARETTA, Assessore,EDOARDO COSENZA, Assessore,ANTONIO DE IESU, Assessore,VALERIO DI PIETRO, Assessore,EMANUELA FERRANTE, Assessore,LAURA LIETO, Assessore,CHIARA MARCIANI, Assessore,CARLO PUCA, Assessore,VINCENZO SANTAGADA, Assessore,MAURA STRIANO, Assessore', 2027, '2026-08-24', 43756, 8392, 1508755, 4351939, '2025', '2025', 0, '2026-02', 1004500, 962003, 921142, 'C', 1034, 'Zona C: dal 15 novembre al 31 marzo, 10 ore al giorno'),
-('066049', 'L''Aquila', 'A345', '80002270660', 'AQ', '066', 'L''Aquila', '13', 'Abruzzo', 'Sud', 'ITF11', '67100', 0, 'protocollo@comune.laquila.postecert.it', '', 'Piazza del Palazzo', '67100', 'www.comune.laquila.it', 70803, '2026-01-01', 473.59, 42.393421, 13.424721, 'Massimo d''Aveia', '10 giugno', 35143, 35660, 47.2, 25.9, 69210, 714, 40230, 19478, 29261, 6232, 1901, 767, 1423, 889, '0862', 1, 'L''Aquila', 0, 0, 'Montagna interna', 1, 'A', '1', '2025-05-31', 2.2, 0.2, 2.9, 1.6, 1.7, 1.0, 26286, '2024', 0.57, 35610, 43072, 205, 47.6, '2024', 7469, '2026-01-01', 'Romania 1811,Albania 707,Macedonia del Nord 691,Ucraina 264,Perù 255', '2025-01-01', 396, 742, '2025 (dati provvisori)', 'PIERLUIGI BIONDI', '2022-06-12', 'VITO COLONNA, Assessore,LAURA CUCCHIARELLA, Assessore,RAFFAELE DANIELE, Assessore,FRANCESCO DE SANTIS, Assessore,PAOLA GIULIANI, Assessore,ERSILIA LANCIA, Assessore,FABRIZIO TARANTA, Assessore,ROBERTO TINARI, Assessore,MANUELA TURSINI, Assessore', 2027, '2026-08-24', 5059, 603, 121844, 342707, '2025', '2025', 1, '2026-02', 68503, 66964, 69210, 'E', 2514, 'Zona E: dal 15 ottobre al 15 aprile, 14 ore al giorno'),
-('070006', 'Campobasso', 'B519', '00071560700', 'CB', '070', 'Campobasso', '14', 'Molise', 'Sud', 'ITF22', '86100', 0, 'comune.campobasso.protocollo@pec.it', '', 'Piazza Vittorio Emanuele, 29', '86100', 'www.comune.campobasso.it', 47399, '2026-01-01', 55.75, 41.567893, 14.662116, 'san Giorgio', NULL, 23098, 24301, 48.5, 27.5, 47587, 701, 38498, 18015, 22179, 3493, 5059, 1936, 2401, 1535, '0874', 1, 'Campobasso', 0, 0, 'Montagna interna', 1, 'A', '2', '2025-05-31', 18.4, 5.7, 3.1, 1.1, 0.1, 0.0, 24377, '2024', 0.79, 26045, 26455, 231, 55.9, '2024', 2725, '2026-01-01', 'Romania 444,Argentina 243,Bangladesh 217,Ucraina 157,Nigeria 151', '2025-01-01', 240, 526, '2025 (dati provvisori)', 'MARIALUISA FORTE', '2024-06-09', 'RAFFAELE BUCCI, Assessore,BIBIANA CHIERCHIA, Assessore,SIMONE CRETELLA, Assessore,ADELE FRARACCI, Assessore,MIMMO MAIO, Assessore,ANGELO MARCHEGGIANI, Assessore,GIUSEPPINA PANICHELLA, Assessore,GIUSEPPE TRIVISONNO, Assessore', 2029, '2026-08-24', 1333, 179, 17123, 35007, '2025', '2025', 1, '2026-02', 50762, 48747, 47587, 'E', 2346, 'Zona E: dal 15 ottobre al 15 aprile, 14 ore al giorno'),
-('072006', 'Bari', 'A662', '80015010723', 'BA', '272', 'Bari', '16', 'Puglia', 'Sud', 'ITF47', '70121,70122,70123,70124,70125,70126,70127,70128,70129,70131,70132', 1, 'archiviogenerale.comunebari@pec.rupar.puglia.it', '', 'Cso Vittorio Emanuele II, 84', '70122', 'www.comune.bari.it', 316248, '2026-01-01', 117.0, 41.103013, 16.8458, 'Nicola di Bari', NULL, 152764, 163484, 48.0, 26.6, 315948, 5, 280347, 125857, 148764, 23102, 2511, 1004, 1491, 501, '080', 1, 'Bari', 0, 1, 'Pianura', 1, 'A', '3', '2025-05-31', 0.1, 0.2, 5.2, 1.3, 3.9, 0.5, 26066, '2024', 0.74, 133173, 166292, 287, 46.0, '2024', 16861, '2026-01-01', 'Georgia 2604,Bangladesh 1758,Romania 966,Albania 938,Pakistan 816', '2025-01-01', 1711, 3609, '2025 (dati provvisori)', 'VITO LECCESE', '2024-06-09', 'MICHELANGELO CAVONE, Assessore,DIEGO DE MARZO, Assessore,NICOLA GRASSO, Assessore,GIOVANNA IACOVONE, Assessore,VITO LACOPPOLA, Assessore,CARLA PALONE, Assessore,ELDA PERLINO, Assessore,PIETRO PETRUZZELLI, Assessore,PAOLA ROMANO, Assessore,DOMENICO SCARAMUZZI, Assessore', 2029, '2026-08-24', 22197, 3473, 1071910, 2211660, '2025', '2025', 0, '2026-02', 316532, 315933, 315948, 'C', 1185, 'Zona C: dal 15 novembre al 31 marzo, 10 ore al giorno'),
-('076063', 'Potenza', 'G942', '00127040764', 'PZ', '076', 'Potenza', '17', 'Basilicata', 'Sud', 'ITF51', '85100', 0, 'protocollo@pec.comune.potenza.it', '', 'Piazza Matteotti, 1', '85100', 'www.comune.potenza.it', 63403, '2026-01-01', 175.44, 40.659336, 15.806666, 'Gerardo Della Porta', '30 maggio', 30604, 32799, 48.5, 26.9, 64850, 819, 55581, 24194, 28698, 5545, 5469, 2047, 2746, 2047, '0971', 1, 'Potenza', 0, 0, 'Montagna interna', 1, 'A', '2a', '2025-05-31', 9.2, 2.0, 0.5, 0.3, 0.4, 0.2, 25552, '2024', 0.81, 35545, 36044, 245, 60.1, '2024', 1968, '2026-01-01', 'Romania 339,Nigeria 176,Bangladesh 172,Ucraina 102,Pakistan 96', '2025-01-01', 341, 776, '2025 (dati provvisori)', 'VINCENZO TELESCA', '2024-06-09', 'MICHELE BENEVENTI, Assessore,LOREDANA COSTANZA, Assessore,FEDERICA D''ANDREA, Assessore,ROBERTO FALOTICO, Assessore,FRANCESCO CARMINE GIUZIO, Assessore,ANNA GRIECO, Assessore,ANGELA LAVALLE, Assessore,GERARDO NARDIELLO, Assessore,ENRICO ETTORE TORLO, Assessore', 2029, '2026-08-24', 1304, 120, 37834, 59734, '2025', '2025', 1, '2026-02', 69060, 66777, 64850, 'E', 2472, 'Zona E: dal 15 ottobre al 15 aprile, 14 ore al giorno'),
-('079023', 'Catanzaro', 'C352', '00129520797', 'CZ', '079', 'Catanzaro', '18', 'Calabria', 'Sud', 'ITF63', '88100', 0, 'ufficio.protocollo@certificata.comune.catanzaro.it', '', 'Via Giovanni Jannoni,68', '88100', 'https://www.comune.catanzaro.it', 82708, '2026-01-01', 111.94, 38.889991, 16.602475, 'Vitaliano da Capua', NULL, 39494, 43214, 47.5, 26.5, 85609, 320, 74060, 32262, 41315, 8608, 2177, 818, 1258, 713, '0961', 1, 'Catanzaro', 0, 1, 'Collina litoranea', 1, 'A', '2', '2025-05-31', 5.5, 4.5, 21.3, 13.7, 20.5, 12.6, 24105, '2024', 0.79, 40218, 40868, 232, 68.9, '2024', 3211, '2026-01-01', 'Marocco 667,Romania 579,Ucraina 260,Filippine 181,Bulgaria 157', '2025-01-01', 466, 972, '2025 (dati provvisori)', 'NICOLA FIORITA', '2022-06-12', 'ANTONIO BATTAGLIA, Assessore,ANNUNZIATO BELCARO, Assessore,IRENE COLOSIMO, Assessore,VINCENZO COSTANTINO, Assessore,GIULIANA FURRER, Assessore,GIUSEPPINA IEMMA, Assessore,LUISA LACAVA, Assessore,DONATELLA MONTEVERDI, Assessore,PASQUALE SQUILLACE, Assessore', 2027, '2026-08-24', 1612, 105, 64824, 131818, '2025', '2025', 0, '2026-02', 95251, 89364, 85609, 'C', 1328, 'Zona C: dal 15 novembre al 31 marzo, 10 ore al giorno'),
-('082053', 'Palermo', 'G273', '80016350821', 'PA', '282', 'Palermo', '19', 'Sicilia', 'Isole', 'ITG12', '90121,90123,90124,90125,90126,90127,90128,90129,90131,90133,90134,90135,90136,90138,90139,90141,90142,90143,90144,90145,90146,90147,90149,90151', 1, 'protocollo@cert.comune.palermo.it', '', 'Piazza Pretoria, 1 - Palazzo Delle Aquile', '90133', 'www.comune.palermo.it', 626273, '2026-01-01', 160.11, 38.130065, 13.331181, 'Santa Rosalia', '4 settembre', 299720, 326553, 45.7, 24.0, 635439, 14, 626491, 259967, 321324, 50962, 1675, 598, 824, 489, '091', 1, 'Palermo', 0, 1, 'Pianura', 1, 'A', '2', '2025-05-31', 12.8, 0.9, 6.4, 7.0, 6.4, 7.0, 24061, '2024', 0.99, 265705, 269569, 293, 17.3, '2024', 27601, '2026-01-01', 'Bangladesh 6397,Sri Lanka 2730,Romania 2502,Ghana 2464,Filippine 1639', '2025-01-01', 4327, 6724, '2025 (dati provvisori)', 'ROBERTO LAGALLA', '2022-06-12', 'BRIGIDA ALAIMO, Assessore,PIETRO ALONGI, Assessore,ALESSANDRO ANELLO, Assessore,DOMENICA CALABRO'', Assessore,MAURIZIO CARTA, Assessore,DARIO FALZONE, Assessore,FABRIZIO FERRANDELLI, Assessore,GIULIANO FORZINETTI, Assessore,SALVATORE ORLANDO, Assessore,ANTONIO RINI, Assessore,ARISTIDE TAMAJO, Assessore', 2027, '2026-08-24', 47267, 7948, 1202472, 3112683, '2025', '2025', 0, '2026-02', 686722, 657561, 635439, 'B', 751, 'Zona B: dal 1 dicembre al 31 marzo, 8 ore al giorno'),
-('118006', 'Cagliari', 'B354', '00147990923', 'CA', '318', 'Cagliari', '20', 'Sardegna', 'Isole', 'ITG2F', '09121,09122,09123,09124,09125,09126,09127,09128,09129,09131,09134', 1, 'protocollogenerale@comune.cagliari.legalmail.it', 'urp@comune.cagliari.it', 'Via Roma, 145', '09124', 'www.comune.cagliari.it', 145981, '2026-01-01', 84.92, 39.224475, 9.088167, 'Saturnino di Cagliari', '30 ottobre', 68229, 77752, 51.2, 30.5, 149092, 6, 148581, 76526, 80111, 13142, 258, 111, 151, 80, '070', 1, 'Cagliari', 0, 1, 'Pianura', 1, 'A', '4', '2025-05-31', 1.5, 0.3, 39.9, 1.8, 39.7, 1.5, 29094, '2024', 0.7, 76753, 84241, 259, 75.9, '2024', 9438, '2026-01-01', 'Filippine 1691,Ucraina 988,Cina 709,Kirghizistan 687,Bangladesh 680', '2025-01-01', 518, 1937, '2025 (dati provvisori)', 'MASSIMO ZEDDA', '2024-06-09', 'GIULIA ANDREOZZI, Assessore,MARIA FRANCESCA CHIAPPE, Assessore,LUISA GIUA MARASSI, Assessore,MATTEO LECIS COCCO ORTU, Assessore,GIUSEPPE MACCIOTTA, Assessore,MARIA CRISTINA MANCINI, Assessore,YURI MARCIALIS, Assessore,ANNA PUDDU, Assessore,CARLO SERRA, Assessore', 2029, '2026-08-24', 15527, 2860, 442441, 1121834, '2025', '2025', 0, '2026-02', 164249, 149883, 149092, 'C', 990, 'Zona C: dal 15 novembre al 31 marzo, 10 ore al giorno');
+INSERT INTO comuni (codice_istat, comune, codice_catastale, codice_fiscale, sigla_provincia, codice_provincia, provincia, codice_regione, regione, ripartizione, nuts3, cap, multi_cap, pec, email, indirizzo, cap_sede, sito_web, popolazione, popolazione_data, superficie_kmq, latitudine, longitudine, patrono, patrono_festa, maschi, femmine, eta_media, quota_65_piu, popolazione_2022, altitudine_centro, residenti_centro_2021, famiglie_centro_2021, abitazioni_centro_2021, edifici_centro_2021, residenti_case_sparse_2021, famiglie_case_sparse_2021, abitazioni_case_sparse_2021, edifici_case_sparse_2021, prefisso, capoluogo_provincia, capoluogo, distanza_capoluogo_km, comune_litoraneo, zona_altimetrica, degurba, area_interna_snai, zona_sismica, zona_sismica_data, frane_area_p3p4_pct, frane_residenti_p3p4_pct, alluvioni_area_p2_pct, alluvioni_residenti_p2_pct, alluvioni_area_p3_pct, alluvioni_residenti_p3_pct, reddito_imponibile_medio, reddito_anno, addizionale_irpef_aliquota_effettiva_pct, addizionale_irpef_versanti, addizionale_irpef_contribuenti, addizionale_irpef_media_euro, raccolta_differenziata_pct, rifiuti_anno, stranieri_residenti, stranieri_data, cittadinanze_principali, cittadinanze_data, nati, morti, bilancio_anno, sindaco, sindaco_data_elezione, giunta, prossime_elezioni_anno, amministratori_data, posti_letto, esercizi_ricettivi, arrivi, presenze, turismo_anno, arrivi_presenze_anno, comune_montano, comuni_montani_data, censimento_2001, censimento_2011, censimento_2021, zona_climatica, gradi_giorno, riscaldamento, censimento_1861, censimento_1871, censimento_1881, censimento_1901, censimento_1911, censimento_1921, censimento_1931, censimento_1936, censimento_1951, censimento_1961, censimento_1971, censimento_1981, censimento_1991) VALUES
+('001272', 'Torino', 'L219', '00514490010', 'TO', '201', 'Torino', '01', 'Piemonte', 'Nord-ovest', 'ITC11', '10121,10122,10123,10124,10125,10126,10127,10128,10129,10131,10132,10133,10134,10135,10136,10137,10138,10139,10141,10142,10143,10144,10145,10146,10147,10148,10149,10151,10152,10153,10154,10155,10156', 1, 'protocollogenerale@cert.comune.torino.it', '', 'Piazza Palazzo Di Citta'' 1', '10138', 'www.comune.torino.it', 855654, '2026-01-01', 130.03, 45.071832, 7.678007, 'Giovanni Battista; Madonna della Consolazione', '24 giugno', 414118, 441536, 47.8, 26.1, 848748, 239, 846567, 432586, 501507, 35793, 812, 287, 364, 210, '011', 1, 'Torino', 0, 0, 'Pianura', 1, 'A', '3', '2025-05-31', 1.2, 0.1, 7.8, 2.1, 3.6, 0.2, 28860, '2024', 0.88, 456224, 510841, 327, 57.4, '2024', 139250, '2026-01-01', 'Romania 40069,Marocco 14717,Perù 8245,Cina 7552,Egitto 6602', '2025-01-01', 5212, 10220, '2025 (dati provvisori)', 'STEFANO LO RUSSO', '2021-10-03', 'DOMENICO CARRETTA, Assessore,PAOLO CHIAVARINO, Assessore,MICHELA FAVARO, Assessore,CHIARA FOGLIETTA, Assessore,PAOLO MAZZOLENI, Assessore,GABRIELLA NARDELLI, Assessore,MARCO PORCEDDA, Assessore,ROSANNA PURCHIA, Assessore,JACOPO ROSATELLI, Assessore,CARLOTTA SALERNO, Assessore,FRANCESCO TRESSO, Assessore', 2027, '2026-08-24', 51541, 8245, 1831636, 4750749, '2025', '2025', 0, '2026-02', 865263, 872367, 848748, 'E', 2617, 'Zona E: dal 15 ottobre al 15 aprile, 14 ore al giorno', 173305, 210873, 250655, 329691, 415667, 499823, 590753, 629115, 719300, 1025822, 1167968, 1117154, 962507),
+('007003', 'Aosta', 'A326', '00120680079', 'AO', '007', 'Valle d''Aosta/Vallée d''Aoste', '02', 'Valle d''Aosta/Vallée d''Aoste', 'Nord-ovest', 'ITC20', '11100', 0, 'protocollo@pec.comune.aosta.it', '', 'Piazza Chanoux, 1', '11100', 'www.comune.aosta.it', 33127, '2026-01-01', 21.4, 45.749486, 7.301287, 'Grato di Aosta', '7 settembre', 15694, 17433, 49.1, 29.0, 33223, 583, 31312, 15646, 19615, 2800, 261, 109, 214, 140, '0165', 1, 'Aosta', 0, 0, 'Montagna interna', 2, 'A', '3', '2025-05-31', 15.5, 1.1, 5.6, 1.5, 4.3, 0.9, 27273, '2024', 0.48, 19858, 22132, 164, 78.6, '2024', 3097, '2026-01-01', 'Romania 670,Marocco 484,Albania 291,Cina 189,Ucraina 174', '2025-01-01', 157, 421, '2025 (dati provvisori)', 'RAFFAELE ROCCO', '2025-09-28', 'CORRADO COMETTO, Assessore,MARCO GHELLER, Assessore,CECILIA LAZZAROTTO, Assessore,SIMONETTA SALERNO, Assessore,ALINA SAPINET, Assessore,LUCA TONINO, Assessore', NULL, '2026-08-24', 4078, 676, 155032, 326674, '2025', '2025', 1, '2026-02', 34062, 34102, 33223, 'E', 2850, 'Zona E: dal 15 ottobre al 15 aprile, 14 ore al giorno', 8231, 7749, 7376, 7554, 7008, 9554, 13962, 16130, 24215, 30633, 36906, 37194, 36214),
+('010025', 'Genova', 'D969', '00856930102', 'GE', '210', 'Genova', '07', 'Liguria', 'Nord-ovest', 'ITC33', '16121,16122,16123,16124,16125,16126,16127,16128,16129,16131,16132,16133,16134,16135,16136,16137,16138,16139,16141,16142,16143,16144,16145,16146,16147,16148,16149,16151,16152,16153,16154,16155,16156,16157,16158,16159,16161,16162,16163,16164,16165,16166,16167', 1, 'comunegenova@postemailcertificata.it', '', 'Via Garibaldi, 9', '16124', 'https://www.comune.genova.it', 566247, '2026-01-01', 239.93, 44.441392, 8.893078, 'Giovanni Battista', '24 giugno', 272950, 293297, 49.3, 28.9, 561203, 19, 551688, 284431, 321348, 37721, 6565, 3284, 4558, 2016, '010', 1, 'Genova', 0, 1, 'Montagna litoranea', 1, 'A', '3', '2025-05-31', 31.2, 5.4, 3.8, 13.3, 2.7, 8.3, 26834, '2024', 0.98, 309160, 380897, 366, 49.8, '2024', 72103, '2026-01-01', 'Ecuador 10404,Albania 7021,Romania 5607,Marocco 5455,Bangladesh 5011', '2025-01-01', 3349, 7748, '2025 (dati provvisori)', 'SILVIA SALIS', '2025-05-25', 'TIZIANA BEGHIN, Assessore,RITA BRUZZONE, Assessore,FRANCESCA COPPOLA, Assessore,MASSIMO FERRANTE, Assessore,CRISTINA LODI, Assessore,GIACOMO MONTANARI, Assessore,DAVIDE PATRONE, Assessore,SILVIA PERICU, Assessore,EMILIO ROBOTTI, Assessore,ALESSANDRO LUIGI TERRILE, Assessore,ARIANNA VISCOGLIOSI, Assessore', 2030, '2026-08-24', 30170, 4807, 1061221, 2285375, '2025', '2025', 0, '2026-02', 610307, 586180, 561203, 'D', 1435, 'Zona D: dal 1 novembre al 15 aprile, 12 ore al giorno', 242447, 256486, 289234, 377610, 465496, 541562, 590736, 634646, 688447, 784194, 816872, 762895, 678771),
+('015146', 'Milano', 'F205', '01199250158', 'MI', '215', 'Milano', '03', 'Lombardia', 'Nord-ovest', 'ITC4C', '20121,20122,20123,20124,20125,20126,20127,20128,20129,20131,20132,20133,20134,20135,20136,20137,20138,20139,20141,20142,20143,20144,20145,20146,20147,20148,20149,20151,20152,20153,20154,20155,20156,20157,20158,20159,20161,20162', 1, 'protocollo@postacert.comune.milano.it', 'protocollo@comune.milano.it', 'Piazza Della Scala, 2', '20121', 'www.comune.milano.it', 1362863, '2026-01-01', 181.17, 45.468408, 9.173046, 'Sant''Ambrogio', NULL, 663800, 699063, 46.2, 22.7, 1349930, 122, 1343289, 717725, 807105, 45430, 710, 310, 471, 109, '02', 1, 'Milano', 0, 0, 'Pianura', 1, 'A', '3', '2025-05-31', 0.0, 0.0, 6.8, 4.8, 2.5, 2.4, 40237, '2024', 0.72, 564440, 831899, 489, 63.3, '2024', 267986, '2026-01-01', 'Egitto 41346,Filippine 34249,Cina 33780,Perù 16324,Sri Lanka 14588', '2025-01-01', 9297, 13639, '2025 (dati provvisori)', 'GIUSEPPE SALA', '2021-10-03', 'LAMBERTO NICOLA GIORGIO BERTOLE'', Assessore,FABIO BOTTERO, Assessore,ALESSIA CAPPELLO, Assessore,ARIANNA MARIA CENSI, Assessore,EMMANUEL CONTE, Assessore,ELENA EVA MARIA GRANDI, Assessore,MARCO PIETRO GRANELLI, Assessore,MARCO MAZZEI, Assessore,MARTINA RIVA, Assessore,GAIA ROMANI, Assessore,TOMMASO SACCHI, Assessore,ANNA SCAVUZZO, Assessore', 2027, '2026-08-24', 185488, 30485, 7640762, 17748326, '2025', '2025', 0, '2026-02', 1256211, 1242123, 1349930, 'E', 2404, 'Zona E: dal 15 ottobre al 15 aprile, 14 ore al giorno', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL),
+('022205', 'Trento', 'L378', '00355870221', 'TN', '022', 'Trento', '04', 'Trentino-Alto Adige/Südtirol', 'Nord-est', 'ITH20', '38121,38122,38123', 1, 'protocollo@pec.comune.trento.it', '', 'Via Belenzani, 19', '38122', 'www.comune.trento.it', 119359, '2026-01-01', 157.76, 46.061342, 11.110764, 'Vigilio di Trento', '26 giugno', 58481, 60878, 46.3, 24.9, 117847, 194, 82756, 39190, 47070, 7517, 3601, 1482, 1931, 978, '0461', 1, 'Trento', 0, 0, 'Montagna interna', 1, 'A', '3', '2025-05-31', 14.2, 1.0, 13.1, 22.5, 0.0, 0.0, 28841, '2024', 0.01, 1593, 77555, 218, 83.3, '2024', 14286, '2026-01-01', 'Romania 2046,Pakistan 1459,Albania 1092,Ucraina 1007,Marocco 886', '2025-01-01', 849, 1117, '2025 (dati provvisori)', 'FRANCO IANESELLI', '2025-05-04', 'MONICA BAGGIA, Assessore,ELISABETTA BOZZARELLI, Assessore,MICHELE BRUGNARA, Assessore,GIULIA CASONATO, Assessore,ANDREAS FERNANDEZ, Assessore,GIANNA FRIZZERA, Assessore,FRANCO IANESELLI, Assessore,ALBERTO PEDROTTI, Assessore', 2030, '2026-08-24', 9079, 746, 515586, 1367821, '2025', '2025', 1, '2026-02', 104946, 114198, 117847, 'F', 3001, 'Zona F: nessun limite di periodo né di ore giornaliere', NULL, NULL, NULL, NULL, NULL, 51174, 55054, 56656, 62887, 75753, 91768, 99179, 101545),
+('027042', 'Venezia', 'L736', '00339370272', 'VE', '227', 'Venezia', '05', 'Veneto', 'Nord-est', 'ITH35', '30012,30030,30121,30122,30123,30124,30125,30126,30131,30132,30133,30135,30141,30142,30170,30171,30172,30173,30174,30175,30176', 1, 'protocolloinformatico@pec.comune.venezia.it', '', 'San Marco, 4136', '30100', 'www.comune.venezia.it', 249385, '2026-01-01', 418.56, 45.466922, 12.345931, 'Marco', '25 aprile', 121434, 127951, 49.2, 28.7, 251944, 2, 44660, 24578, 38601, 7581, 6041, 2586, 3085, 1892, '041', 1, 'Venezia', 0, 1, 'Pianura', 1, 'A', '3', '2025-05-31', 0.0, 0.0, 4.6, 24.7, 4.5, 24.3, 27108, '2024', 0.78, 148579, 162178, 261, 63.7, '2024', 41962, '2026-01-01', 'Bangladesh 9483,Romania 6271,Cina 3837,Moldova 2706,Ucraina 2537', '2025-01-01', 1409, 3345, '2025 (dati provvisori)', 'SIMONE VENTURINI', '2026-05-24', 'RICCARDO BRUNELLO, Assessore,MAIKA CANTON, Assessore,SEBASTIANO COSTALONGA, Assessore,ERMELINDA DAMIANO, Assessore,PAOLINO D''ANNA, Assessore,SILVIA PERUZZO MEGGETTO, Assessore,PAOLO ROMOR, Assessore,ALESSANDRO SCARPA, Assessore,FRANCESCA ZACCARIOTTO, Assessore,MICHELE ZUIN, Assessore', 2031, '2026-08-24', 91556, 10853, 5858665, 12925741, '2025', '2025', 0, '2026-02', 271073, 261362, 251944, 'E', 2345, 'Zona E: dal 15 ottobre al 15 aprile, 14 ore al giorno', NULL, 164965, 165802, 189368, 208463, 223373, 250327, 264027, 316891, 347347, 363062, 346146, 309422),
+('032006', 'Trieste', 'L424', '00210240321', 'TS', '032', 'Trieste', '06', 'Friuli-Venezia Giulia', 'Nord-est', 'ITH44', '34121,34122,34123,34124,34125,34126,34127,34128,34129,34131,34132,34133,34134,34135,34136,34137,34138,34139,34141,34142,34143,34144,34145,34146,34147,34148,34149,34151', 1, 'comune.trieste@certgov.fvg.it', '', 'Piazza Dell''Unita'' D''Italia, 4', '34121', 'www.comune.trieste.it', 198622, '2026-01-01', 85.05, 45.663765, 13.798725, 'Giusto di Trieste', '2 novembre', 95985, 102637, 49.2, 28.6, 199015, 2, 184067, 98298, 117241, 18378, 313, 154, 225, 182, '040', 1, 'Trieste', 0, 1, 'Collina litoranea', 1, 'A', '3', '2025-05-31', 0.6, 0.3, 0.5, 0.3, 0.2, 0.1, 27438, '2024', 0.77, 114796, 130700, 272, 47.9, '2024', 25444, '2026-01-01', 'Serbia 3547,Romania 3044,Kosovo 2031,Ucraina 1339,Pakistan 1336', '2025-01-01', 1199, 2673, '2025 (dati provvisori)', 'ROBERTO DIPIAZZA', '2021-10-03', 'STEFANO AVIAN, Assessore,MICHELE BABUDER, Assessore,EVEREST BERTOLI, Assessore,MAURIZIO DE BLASIO, Assessore,CATERINA DE GAVARDO, Assessore,ELISA LODI, Assessore,GIORGIO ROSSI, Assessore,SANDRA SAVINO, Assessore,MASSIMO TOGNOLLI, Assessore,SERENA TONEL, Assessore', 2027, '2026-08-24', 15808, 1992, 674246, 1665429, '2025', '2025', 0, '2026-02', 211184, 202123, 199015, 'E', 2102, 'Zona E: dal 15 ottobre al 15 aprile, 14 ore al giorno', NULL, NULL, NULL, NULL, NULL, 239558, 250170, 248307, 272522, 272723, 271879, 252369, 231100),
+('037006', 'Bologna', 'A944', '01232710374', 'BO', '237', 'Bologna', '08', 'Emilia-Romagna', 'Nord-est', 'ITH55', '40121,40122,40123,40124,40125,40126,40127,40128,40129,40131,40132,40133,40134,40135,40136,40137,40138,40139,40141', 1, 'protocollogenerale@pec.comune.bologna.it', '', 'Piazza Maggiore 6', '40121', 'www.comune.bologna.it', 391473, '2026-01-01', 140.6, 44.498009, 11.333306, 'Caterina da Bologna; Petronio', NULL, 188003, 203470, 47.0, 24.6, 387842, 54, 381754, 205249, 224041, 22896, 4974, 2122, 2573, 929, '051', 1, 'Bologna', 0, 0, 'Collina interna', 1, 'A', '3', '2025-05-31', 6.7, 0.1, 57.7, 43.1, 5.9, 1.1, 31449, '2024', 0.76, 214064, 251203, 318, 72.8, '2024', 59425, '2026-01-01', 'Romania 9015,Bangladesh 4877,Filippine 4490,Pakistan 4453,Cina 4122', '2025-01-01', 2427, 4428, '2025 (dati provvisori)', 'MATTEO LEPORE', '2021-10-03', 'DANIELE ARA, Assessore,ANNA LISA BONI, Assessore,SIMONE BORSARI, Assessore,MASSIMO BUGANI, Assessore,EMILY CLANCY, Assessore,LUISA GUIDONE, Assessore,RAFFAELE LAUDANI, Assessore,ROBERTA LI CALZI, Assessore,VALENTINA ORIOLI, Assessore,LUCA RIZZO NERVO, Assessore', 2027, '2026-08-24', 36323, 5366, 2271428, 5240124, '2025', '2025', 0, '2026-02', 371217, 371337, 387842, 'E', 2259, 'Zona E: dal 15 ottobre al 15 aprile, 14 ore al giorno', 116874, 118217, 126178, 153271, 179311, 212754, 249226, 281162, 340526, 444872, 490528, 459080, 404378),
+('042002', 'Ancona', 'A271', '00351040423', 'AN', '042', 'Ancona', '11', 'Marche', 'Centro', 'ITI32', '60121,60122,60123,60124,60125,60126,60127,60128,60129,60131', 1, 'comune.ancona@emarche.it', '', 'Piazza XXIV Maggio, 1', '60100', 'www.comune.ancona.it', 100151, '2026-01-01', 124.11, 43.572762, 13.492028, 'Ciriaco di Gerusalemme', '4 maggio', 49609, 50542, 47.9, 26.8, 98402, 16, 88534, 42732, 47444, 8086, 4322, 1841, 2806, 1677, '071', 1, 'Ancona', 0, 1, 'Collina litoranea', 1, 'A', '2', '2025-05-31', 8.4, 3.3, 1.4, 0.6, NULL, NULL, 26687, '2024', 0.79, 61303, 62260, 246, 63.5, '2024', 16360, '2026-01-01', 'Bangladesh 3075,Romania 2246,Albania 1367,Perù 1083,Filippine 671', '2025-01-01', 635, 1082, '2025 (dati provvisori)', 'DANIELE SILVETTI', '2023-05-14', 'ANTONELLA ANDREOLI, Assessore,MARCO BATTINO, Assessore,DANIELE BERARDINELLI, Assessore,ANNA MARIA BERTINI, Assessore,MANUELA CAUCCI, Assessore,ANGELO ELIANTONIO, Assessore,ORLANDA LATINI, Assessore,STEFANO TOMBOLINI, Assessore,GIOVANNI ZINNI, Assessore', 2028, '2026-08-24', 5505, 553, 224000, 490860, '2025', '2025', 0, '2026-02', 100507, 100497, 98402, 'D', 1688, 'Zona D: dal 1 novembre al 15 aprile, 12 ore al giorno', 49375, 48738, 50703, 57689, 65804, 68907, 74227, 79677, 85763, 100485, 109789, 106498, 101285),
+('048017', 'Firenze', 'D612', '01307110484', 'FI', '248', 'Firenze', '09', 'Toscana', 'Centro', 'ITI14', '50121,50122,50123,50124,50125,50126,50127,50129,50131,50132,50133,50134,50135,50136,50137,50139,50141,50142,50143,50144,50145', 1, 'protocollo@pec.comune.fi.it', 'segreteria.urp@comune.fi.it', 'Palazzo Vecchio, Piazza Della Signoria', '50122', 'www.comune.fi.it', 361625, '2026-01-01', 102.18, 43.780129, 11.245008, 'Giovanni Battista', '24 giugno', 171535, 190090, 48.3, 26.8, 361619, 50, 353356, 181557, 201242, 38096, 3523, 1565, 2068, 987, '055', 1, 'Firenze', 0, 0, 'Collina interna', 1, 'A', '3', '2025-05-31', 9.2, 0.8, 37.3, 51.1, 6.8, 2.4, 30016, '2024', 0.18, 132899, 227510, 108, 60.7, '2024', 57735, '2026-01-01', 'Perù 6573,Romania 6045,Cina 6040,Albania 4504,Filippine 4188', '2025-01-01', 2123, 4208, '2025 (dati provvisori)', 'SARA FUNARO', '2024-06-09', 'BENEDETTA ALBANESE, Assessore,GIOVANNI BETTARINI, Assessore,CATERINA BITI, Assessore,DARIO DANTI, Assessore,PAOLA GALGANI, Assessore,ANDREA GIORGIO, Assessore,NICOLA PAULESU, Assessore,LETIZIA PERINI, Assessore,LAURA SPARAVIGNA, Assessore,JACOPO VICINI, Assessore', 2029, '2026-08-24', 131733, 19257, 4758667, 11515398, '2025', '2025', 0, '2026-02', 356118, 358079, 361619, 'D', 1821, 'Zona D: dal 1 novembre al 15 aprile, 12 ore al giorno', 150864, 201138, 196072, 236635, 258056, 280133, 304160, 321176, 374625, 436516, 457803, 448331, 403294),
+('054039', 'Perugia', 'G478', '00163570542', 'PG', '054', 'Perugia', '10', 'Umbria', 'Centro', 'ITI21', '06070,06087,06121,06122,06123,06124,06125,06126,06127,06128,06129,06131,06132,06133,06134,06135', 1, 'comune.perugia@postacert.umbria.it', '', 'Corso Vannucci, 19', '06121', 'www.comune.perugia.it', 162384, '2026-01-01', 449.41, 43.136539, 12.395087, 'Colomba da Rieti; Costanzo di Perugia', NULL, 78351, 84033, 47.5, 26.1, 162362, 493, 68946, 34927, 42805, 8483, 10893, 4250, 6111, 3743, '075', 1, 'Perugia', 0, 0, 'Collina interna', 1, 'A', '2', '2025-05-31', 4.6, 3.1, 5.0, 2.5, 3.1, 1.2, 26446, '2024', 0.77, 87676, 99174, 263, 72.4, '2024', 21436, '2026-01-01', 'Romania 3283,Albania 1980,Marocco 1458,Ucraina 1419,Ecuador 1298', '2025-01-01', 884, 1746, '2025 (dati provvisori)', 'VITTORIA FERDINANDI', '2024-06-09', 'FABRIZIO CROCE, Assessore,DAVID GROHMANN, Assessore,MARCO PIERINI, Assessore,ALESSANDRA SARTORE, Assessore,COSTANZA SPERA, Assessore,ANDREA STAFISSO, Assessore,FRANCESCA TIZI, Assessore,PIERLUIGI VOSSI, Assessore,FRANCESCO ZUCCHERINI, Assessore', 2029, '2026-08-24', 12494, 1132, 495825, 1306109, '2025', '2025', 0, '2026-02', 149125, 162449, 162362, 'E', 2289, 'Zona E: dal 15 ottobre al 15 aprile, 14 ore al giorno', 42515, 49507, 50718, 60822, 66277, 72404, 77352, 82407, 95310, 112511, 129921, 142348, 144732),
+('058091', 'Roma', 'H501', '02438750586', 'RM', '258', 'Roma', '12', 'Lazio', 'Centro', 'ITI43', '00040,00118,00119,00120,00121,00122,00123,00124,00125,00126,00127,00128,00131,00132,00133,00134,00135,00136,00137,00138,00139,00141,00142,00143,00144,00145,00146,00147,00148,00149,00151,00152,00153,00154,00155,00156,00157,00158,00159,00161,00162,00163,00164,00165,00166,00167,00168,00169,00171,00172,00173,00174,00175,00176,00177,00178,00179,00181,00182,00183,00184,00185,00186,00187,00188,00189,00191,00192,00193,00194,00195,00196,00197,00198,00199', 1, 'protocollo.segretariato@pec.comune.roma.it', '', 'Piazza Del Campidoglio, 1', '00186', 'www.comune.roma.it', 2745062, '2026-01-01', 1288.67, 41.885269, 12.46076, 'Paolo di Tarso; Pietro', NULL, 1307339, 1437723, 47.3, 24.4, 2749031, 20, 2396261, 1169077, 1278450, 135217, 26466, 11534, 12132, 6033, '06', 1, 'Roma', 0, 1, 'Pianura', 1, 'A', '2A-3A-3B', '2025-05-31', 0.3, 0.1, 9.1, 3.7, 6.6, 1.6, 31223, '2024', 0.87, 1359899, 1540623, 361, 48.0, '2024', 355837, '2026-01-01', 'Romania 71715,Filippine 37504,Bangladesh 35139,Cina 17613,Ucraina 15817', '2025-01-01', 15817, 28890, '2025 (dati provvisori)', 'ROBERTO GUALTIERI', '2021-10-03', 'SABRINA ALFONSI, Assessore,GIULIO BUGARINI, Assessore,BARBARA FUNARI, Assessore,MONICA LUCARELLI, Assessore,ALESSANDRO ONORATO, Assessore,EUGENIO PATANE'', Assessore,CLAUDIA PRATELLI, Assessore,SILVIA SCOZZESE, Assessore,ORNELLA SEGNALINI, Assessore,MASSIMILIANO SMERIGLIO, Assessore,MAURIZIO VELOCCIA, Assessore,ANDREA TOBIA ZEVI, Assessore', 2027, '2026-08-24', 419238, 56468, 13482329, 50383357, '2025', '2025', 0, '2026-02', 2546804, 2617175, 2749031, 'D', 1415, 'Zona D: dal 1 novembre al 15 aprile, 12 ore al giorno', NULL, 212386, 273893, 422319, 518804, 660091, 930723, 1150338, 1651393, 2187682, 2781385, 2839638, 2775250),
+('063049', 'Napoli', 'F839', '80014890638', 'NA', '263', 'Napoli', '15', 'Campania', 'Sud', 'ITF33', '80041,80121,80122,80123,80124,80125,80126,80127,80128,80129,80131,80132,80133,80134,80135,80136,80137,80138,80139,80141,80142,80143,80144,80145,80146,80147', 1, 'protocollo@pec.comune.napoli.it', '', 'PALAZZO SAN GIACOMO PIAZZA MUNICIPIO', '80133', 'www.comune.napoli.it', 905050, '2026-01-01', 119.03, 40.856651, 14.239628, 'San Gennaro', '19 settembre', 436314, 468736, 45.3, 22.9, 921142, 17, 919620, 373985, 438175, 40042, 1259, 475, 656, 228, '081', 1, 'Napoli', 0, 1, 'Collina litoranea', 1, 'A', '2', '2025-05-31', 12.4, 4.6, 1.7, 0.8, 1.4, 0.6, 24332, '2024', 0.94, 305679, 366867, 340, 44.4, '2024', 64179, '2026-01-01', 'Sri Lanka 15018,Ucraina 7906,Cina 4201,Pakistan 3961,Bangladesh 2912', '2025-01-01', 6173, 9813, '2025 (dati provvisori)', 'GAETANO MANFREDI', '2021-10-03', 'TERESA ARMATO, Assessore,PIER PAOLO BARETTA, Assessore,EDOARDO COSENZA, Assessore,ANTONIO DE IESU, Assessore,VALERIO DI PIETRO, Assessore,EMANUELA FERRANTE, Assessore,LAURA LIETO, Assessore,CHIARA MARCIANI, Assessore,CARLO PUCA, Assessore,VINCENZO SANTAGADA, Assessore,MAURA STRIANO, Assessore', 2027, '2026-08-24', 43756, 8392, 1508755, 4351939, '2025', '2025', 0, '2026-02', 1004500, 962003, 921142, 'C', 1034, 'Zona C: dal 15 novembre al 31 marzo, 10 ore al giorno', 484026, 489008, 535206, 621213, 751211, 859629, 831781, 865913, 1010550, 1182815, 1226594, 1212387, 1067365),
+('066049', 'L''Aquila', 'A345', '80002270660', 'AQ', '066', 'L''Aquila', '13', 'Abruzzo', 'Sud', 'ITF11', '67100', 0, 'protocollo@comune.laquila.postecert.it', '', 'Piazza del Palazzo', '67100', 'www.comune.laquila.it', 70803, '2026-01-01', 473.59, 42.393421, 13.424721, 'Massimo d''Aveia', '10 giugno', 35143, 35660, 47.2, 25.9, 69210, 714, 40230, 19478, 29261, 6232, 1901, 767, 1423, 889, '0862', 1, 'L''Aquila', 0, 0, 'Montagna interna', 1, 'A', '1', '2025-05-31', 2.2, 0.2, 2.9, 1.6, 1.7, 1.0, 26286, '2024', 0.57, 35610, 43072, 205, 47.6, '2024', 7469, '2026-01-01', 'Romania 1811,Albania 707,Macedonia del Nord 691,Ucraina 264,Perù 255', '2025-01-01', 396, 742, '2025 (dati provvisori)', 'PIERLUIGI BIONDI', '2022-06-12', 'VITO COLONNA, Assessore,LAURA CUCCHIARELLA, Assessore,RAFFAELE DANIELE, Assessore,FRANCESCO DE SANTIS, Assessore,PAOLA GIULIANI, Assessore,ERSILIA LANCIA, Assessore,FABRIZIO TARANTA, Assessore,ROBERTO TINARI, Assessore,MANUELA TURSINI, Assessore', 2027, '2026-08-24', 5059, 603, 121844, 342707, '2025', '2025', 1, '2026-02', 68503, 66964, 69210, 'E', 2514, 'Zona E: dal 15 ottobre al 15 aprile, 14 ore al giorno', 33569, 35172, 39072, 43829, 45125, 48204, 51174, 51160, 54633, 56019, 60131, 63678, 66813),
+('070006', 'Campobasso', 'B519', '00071560700', 'CB', '070', 'Campobasso', '14', 'Molise', 'Sud', 'ITF22', '86100', 0, 'comune.campobasso.protocollo@pec.it', '', 'Piazza Vittorio Emanuele, 29', '86100', 'www.comune.campobasso.it', 47399, '2026-01-01', 55.75, 41.567893, 14.662116, 'san Giorgio', NULL, 23098, 24301, 48.5, 27.5, 47587, 701, 38498, 18015, 22179, 3493, 5059, 1936, 2401, 1535, '0874', 1, 'Campobasso', 0, 0, 'Montagna interna', 1, 'A', '2', '2025-05-31', 18.4, 5.7, 3.1, 1.1, 0.1, 0.0, 24377, '2024', 0.79, 26045, 26455, 231, 55.9, '2024', 2725, '2026-01-01', 'Romania 444,Argentina 243,Bangladesh 217,Ucraina 157,Nigeria 151', '2025-01-01', 240, 526, '2025 (dati provvisori)', 'MARIALUISA FORTE', '2024-06-09', 'RAFFAELE BUCCI, Assessore,BIBIANA CHIERCHIA, Assessore,SIMONE CRETELLA, Assessore,ADELE FRARACCI, Assessore,MIMMO MAIO, Assessore,ANGELO MARCHEGGIANI, Assessore,GIUSEPPINA PANICHELLA, Assessore,GIUSEPPE TRIVISONNO, Assessore', 2029, '2026-08-24', 1333, 179, 17123, 35007, '2025', '2025', 1, '2026-02', 50762, 48747, 47587, 'E', 2346, 'Zona E: dal 15 ottobre al 15 aprile, 14 ore al giorno', 12802, 14311, 14845, 14724, 16791, 16413, 19955, 22525, 28678, 34011, 41782, 48291, 50941),
+('072006', 'Bari', 'A662', '80015010723', 'BA', '272', 'Bari', '16', 'Puglia', 'Sud', 'ITF47', '70121,70122,70123,70124,70125,70126,70127,70128,70129,70131,70132', 1, 'archiviogenerale.comunebari@pec.rupar.puglia.it', '', 'Cso Vittorio Emanuele II, 84', '70122', 'www.comune.bari.it', 316248, '2026-01-01', 117.0, 41.103013, 16.8458, 'Nicola di Bari', NULL, 152764, 163484, 48.0, 26.6, 315948, 5, 280347, 125857, 148764, 23102, 2511, 1004, 1491, 501, '080', 1, 'Bari', 0, 1, 'Pianura', 1, 'A', '3', '2025-05-31', 0.1, 0.2, 5.2, 1.3, 3.9, 0.5, 26066, '2024', 0.74, 133173, 166292, 287, 46.0, '2024', 16861, '2026-01-01', 'Georgia 2604,Bangladesh 1758,Romania 966,Albania 938,Pakistan 816', '2025-01-01', 1711, 3609, '2025 (dati provvisori)', 'VITO LECCESE', '2024-06-09', 'MICHELANGELO CAVONE, Assessore,DIEGO DE MARZO, Assessore,NICOLA GRASSO, Assessore,GIOVANNA IACOVONE, Assessore,VITO LACOPPOLA, Assessore,CARLA PALONE, Assessore,ELDA PERLINO, Assessore,PIETRO PETRUZZELLI, Assessore,PAOLA ROMANO, Assessore,DOMENICO SCARAMUZZI, Assessore', 2029, '2026-08-24', 22197, 3473, 1071910, 2211660, '2025', '2025', 0, '2026-02', 316532, 315933, 315948, 'C', 1185, 'Zona C: dal 15 novembre al 31 marzo, 10 ore al giorno', 44572, 61541, 72624, 94236, 121633, 136247, 172600, 197918, 268183, 312023, 357274, 371022, 342309),
+('076063', 'Potenza', 'G942', '00127040764', 'PZ', '076', 'Potenza', '17', 'Basilicata', 'Sud', 'ITF51', '85100', 0, 'protocollo@pec.comune.potenza.it', '', 'Piazza Matteotti, 1', '85100', 'www.comune.potenza.it', 63403, '2026-01-01', 175.44, 40.659336, 15.806666, 'Gerardo Della Porta', '30 maggio', 30604, 32799, 48.5, 26.9, 64850, 819, 55581, 24194, 28698, 5545, 5469, 2047, 2746, 2047, '0971', 1, 'Potenza', 0, 0, 'Montagna interna', 1, 'A', '2a', '2025-05-31', 9.2, 2.0, 0.5, 0.3, 0.4, 0.2, 25552, '2024', 0.81, 35545, 36044, 245, 60.1, '2024', 1968, '2026-01-01', 'Romania 339,Nigeria 176,Bangladesh 172,Ucraina 102,Pakistan 96', '2025-01-01', 341, 776, '2025 (dati provvisori)', 'VINCENZO TELESCA', '2024-06-09', 'MICHELE BENEVENTI, Assessore,LOREDANA COSTANZA, Assessore,FEDERICA D''ANDREA, Assessore,ROBERTO FALOTICO, Assessore,FRANCESCO CARMINE GIUZIO, Assessore,ANNA GRIECO, Assessore,ANGELA LAVALLE, Assessore,GERARDO NARDIELLO, Assessore,ENRICO ETTORE TORLO, Assessore', 2029, '2026-08-24', 1304, 120, 37834, 59734, '2025', '2025', 1, '2026-02', 69060, 66777, 64850, 'E', 2472, 'Zona E: dal 15 ottobre al 15 aprile, 14 ore al giorno', 16036, 18413, 20353, 16163, 16818, 18257, 21830, 25103, 32574, 43545, 56597, 64358, 65714),
+('079023', 'Catanzaro', 'C352', '00129520797', 'CZ', '079', 'Catanzaro', '18', 'Calabria', 'Sud', 'ITF63', '88100', 0, 'ufficio.protocollo@certificata.comune.catanzaro.it', '', 'Via Giovanni Jannoni,68', '88100', 'https://www.comune.catanzaro.it', 82708, '2026-01-01', 111.94, 38.889991, 16.602475, 'Vitaliano da Capua', NULL, 39494, 43214, 47.5, 26.5, 85609, 320, 74060, 32262, 41315, 8608, 2177, 818, 1258, 713, '0961', 1, 'Catanzaro', 0, 1, 'Collina litoranea', 1, 'A', '2', '2025-05-31', 5.5, 4.5, 21.3, 13.7, 20.5, 12.6, 24105, '2024', 0.79, 40218, 40868, 232, 68.9, '2024', 3211, '2026-01-01', 'Marocco 667,Romania 579,Ucraina 260,Filippine 181,Bulgaria 157', '2025-01-01', 466, 972, '2025 (dati provvisori)', 'NICOLA FIORITA', '2022-06-12', 'ANTONIO BATTAGLIA, Assessore,ANNUNZIATO BELCARO, Assessore,IRENE COLOSIMO, Assessore,VINCENZO COSTANTINO, Assessore,GIULIANA FURRER, Assessore,GIUSEPPINA IEMMA, Assessore,LUISA LACAVA, Assessore,DONATELLA MONTEVERDI, Assessore,PASQUALE SQUILLACE, Assessore', 2027, '2026-08-24', 1612, 105, 64824, 131818, '2025', '2025', 0, '2026-02', 95251, 89364, 85609, 'C', 1328, 'Zona C: dal 15 novembre al 31 marzo, 10 ore al giorno', 22378, 24226, 27814, 32005, 34103, 35623, 40533, 45400, 59969, 74037, 86284, 100832, 96614),
+('082053', 'Palermo', 'G273', '80016350821', 'PA', '282', 'Palermo', '19', 'Sicilia', 'Isole', 'ITG12', '90121,90123,90124,90125,90126,90127,90128,90129,90131,90133,90134,90135,90136,90138,90139,90141,90142,90143,90144,90145,90146,90147,90149,90151', 1, 'protocollo@cert.comune.palermo.it', '', 'Piazza Pretoria, 1 - Palazzo Delle Aquile', '90133', 'www.comune.palermo.it', 626273, '2026-01-01', 160.11, 38.130065, 13.331181, 'Santa Rosalia', '4 settembre', 299720, 326553, 45.7, 24.0, 635439, 14, 626491, 259967, 321324, 50962, 1675, 598, 824, 489, '091', 1, 'Palermo', 0, 1, 'Pianura', 1, 'A', '2', '2025-05-31', 12.8, 0.9, 6.4, 7.0, 6.4, 7.0, 24061, '2024', 0.99, 265705, 269569, 293, 17.3, '2024', 27601, '2026-01-01', 'Bangladesh 6397,Sri Lanka 2730,Romania 2502,Ghana 2464,Filippine 1639', '2025-01-01', 4327, 6724, '2025 (dati provvisori)', 'ROBERTO LAGALLA', '2022-06-12', 'BRIGIDA ALAIMO, Assessore,PIETRO ALONGI, Assessore,ALESSANDRO ANELLO, Assessore,DOMENICA CALABRO'', Assessore,MAURIZIO CARTA, Assessore,DARIO FALZONE, Assessore,FABRIZIO FERRANDELLI, Assessore,GIULIANO FORZINETTI, Assessore,SALVATORE ORLANDO, Assessore,ANTONIO RINI, Assessore,ARISTIDE TAMAJO, Assessore', 2027, '2026-08-24', 47267, 7948, 1202472, 3112683, '2025', '2025', 0, '2026-02', 686722, 657561, 635439, 'B', 751, 'Zona B: dal 1 dicembre al 31 marzo, 8 ore al giorno', 199911, 223689, 244898, 309566, 339465, 397486, 379905, 411879, 490692, 587985, 642814, 701782, 698556),
+('118006', 'Cagliari', 'B354', '00147990923', 'CA', '318', 'Cagliari', '20', 'Sardegna', 'Isole', 'ITG2F', '09121,09122,09123,09124,09125,09126,09127,09128,09129,09131,09134', 1, 'protocollogenerale@comune.cagliari.legalmail.it', 'urp@comune.cagliari.it', 'Via Roma, 145', '09124', 'www.comune.cagliari.it', 145981, '2026-01-01', 84.92, 39.224475, 9.088167, 'Saturnino di Cagliari', '30 ottobre', 68229, 77752, 51.2, 30.5, 149092, 6, 148581, 76526, 80111, 13142, 258, 111, 151, 80, '070', 1, 'Cagliari', 0, 1, 'Pianura', 1, 'A', '4', '2025-05-31', 1.5, 0.3, 39.9, 1.8, 39.7, 1.5, 29094, '2024', 0.7, 76753, 84241, 259, 75.9, '2024', 9438, '2026-01-01', 'Filippine 1691,Ucraina 988,Cina 709,Kirghizistan 687,Bangladesh 680', '2025-01-01', 518, 1937, '2025 (dati provvisori)', 'MASSIMO ZEDDA', '2024-06-09', 'GIULIA ANDREOZZI, Assessore,MARIA FRANCESCA CHIAPPE, Assessore,LUISA GIUA MARASSI, Assessore,MATTEO LECIS COCCO ORTU, Assessore,GIUSEPPE MACCIOTTA, Assessore,MARIA CRISTINA MANCINI, Assessore,YURI MARCIALIS, Assessore,ANNA PUDDU, Assessore,CARLO SERRA, Assessore', 2029, '2026-08-24', 15527, 2860, 442441, 1121834, '2025', '2025', 0, '2026-02', 164249, 149883, 149092, 'C', 990, 'Zona C: dal 15 novembre al 31 marzo, 10 ore al giorno', 37243, 37135, 43472, 61678, 70132, 73024, 92689, 97996, 130511, 173540, 211377, 219648, 204237);
 
 CREATE TABLE cap (
   codice_istat TEXT,
@@ -5226,7 +5239,7 @@ INSERT INTO cap_vie (codice_istat, via, cap, indirizzi) VALUES
 ('015146', 'Via Alfonso Corti', '20133', 10),
 ('015146', 'Via Alfonso Cossa', '20138', 25),
 ('015146', 'Via Alfonso Lamarmora', '20122', 48),
-('015146', 'Via Alfredo Albertini', '20154', 5),
+('015146', 'Via Alfredo Albertini', '20154', 7),
 ('015146', 'Via Alfredo Campanini', '20124', 4),
 ('015146', 'Via Alfredo Cappellini', '20124', 23),
 ('015146', 'Via Alfredo Catalani', '20131', 36),
@@ -5252,7 +5265,7 @@ INSERT INTO cap_vie (codice_istat, via, cap, indirizzi) VALUES
 ('015146', 'Via Amerigo Vespucci', '20124', 12),
 ('015146', 'Via Amero Cagnoni', '20146', 3),
 ('015146', 'Via Amilcare Bonomi', '20158', 1),
-('015146', 'Via Aminto Caretto', '20124', 4),
+('015146', 'Via Aminto Caretto', '20124', 5),
 ('015146', 'Via Ampola', '20139', 12),
 ('015146', 'Via Anacreonte', '20132', 4),
 ('015146', 'Via Anco Marzio', '20123', 6),
@@ -5599,13 +5612,14 @@ INSERT INTO cap_vie (codice_istat, via, cap, indirizzi) VALUES
 ('015146', 'Via Carlo Goldoni', '20129', 31),
 ('015146', 'Via Carlo Goldoni', '20133', 3),
 ('015146', 'Via Carlo Gomes', '20124', 7),
-('015146', 'Via Carlo Ilarione Petitti', '20149', 2),
+('015146', 'Via Carlo Ilarione Petitti', '20149', 5),
 ('015146', 'Via Carlo Imbonati', '20159', 9),
 ('015146', 'Via Carlo Linati', '20128', 5),
 ('015146', 'Via Carlo Linneo', '20145', 2),
 ('015146', 'Via Carlo Maderno', '20136', 4),
 ('015146', 'Via Carlo Maria Maggi', '20154', 12),
 ('015146', 'Via Carlo Maria Martini', '20122', 4),
+('015146', 'Via Carlo Marochetti', '20129', 2),
 ('015146', 'Via Carlo Marochetti', '20139', 3),
 ('015146', 'Via Carlo Marx', '20153', 5),
 ('015146', 'Via Carlo Matteucci', '20129', 1),
@@ -5649,9 +5663,9 @@ INSERT INTO cap_vie (codice_istat, via, cap, indirizzi) VALUES
 ('015146', 'Via Castel Morrone', '20129', 20),
 ('015146', 'Via Castelfidardo', '20121', 21),
 ('015146', 'Via Catania', '20133', 10),
-('015146', 'Via Cavalcabò', '20146', 11),
-('015146', 'Via Cavriana', '20134', 6);
+('015146', 'Via Cavalcabò', '20146', 11);
 INSERT INTO cap_vie (codice_istat, via, cap, indirizzi) VALUES
+('015146', 'Via Cavriana', '20134', 6),
 ('015146', 'Via Cecilio Stazio', '20131', 9),
 ('015146', 'Via Cefalonia', '20156', 2),
 ('015146', 'Via Celeste Clericetti', '20133', 4),
@@ -5719,7 +5733,7 @@ INSERT INTO cap_vie (codice_istat, via, cap, indirizzi) VALUES
 ('015146', 'Via Collecchio', '20148', 1),
 ('015146', 'Via Collodi', '20123', 3),
 ('015146', 'Via Colonnetta', '20122', 4),
-('015146', 'Via Coluccio Salutati', '20144', 12),
+('015146', 'Via Coluccio Salutati', '20144', 16),
 ('015146', 'Via Comacchio', '20139', 1),
 ('015146', 'Via Comasina', '20161', 1),
 ('015146', 'Via Comelico', '20135', 3),
@@ -5999,7 +6013,7 @@ INSERT INTO cap_vie (codice_istat, via, cap, indirizzi) VALUES
 ('015146', 'Via Filippo Turati', '20121', 52),
 ('015146', 'Via Filodrammatici', '20121', 9),
 ('015146', 'Via Finanzieri d''Italia', '20162', 1),
-('015146', 'Via Fiori Chiari', '20121', 49),
+('015146', 'Via Fiori Chiari', '20121', 50),
 ('015146', 'Via Fiori Oscuri', '20121', 14),
 ('015146', 'Via Fiuggi', '20159', 10),
 ('015146', 'Via Flavio Andò', '20156', 4),
@@ -6150,9 +6164,9 @@ INSERT INTO cap_vie (codice_istat, via, cap, indirizzi) VALUES
 ('015146', 'Via Geremia Meleri', '20138', 1),
 ('015146', 'Via Germana De Stael', '20158', 3),
 ('015146', 'Via Gerolamo Borgazzi', '20122', 7),
-('015146', 'Via Gerolamo Cardano', '20124', 4),
-('015146', 'Via Gerolamo Chizzolini', '20154', 5);
+('015146', 'Via Gerolamo Cardano', '20124', 4);
 INSERT INTO cap_vie (codice_istat, via, cap, indirizzi) VALUES
+('015146', 'Via Gerolamo Chizzolini', '20154', 5),
 ('015146', 'Via Gerolamo Forni', '20161', 1),
 ('015146', 'Via Gerolamo Morone', '20121', 10),
 ('015146', 'Via Gerolamo Rovetta', '20127', 5),
@@ -6256,7 +6270,7 @@ INSERT INTO cap_vie (codice_istat, via, cap, indirizzi) VALUES
 ('015146', 'Via Giovanni Battista Piranesi', '20137', 9),
 ('015146', 'Via Giovanni Battista Pirelli', '20124', 25),
 ('015146', 'Via Giovanni Battista Ramusio', '20141', 3),
-('015146', 'Via Giovanni Battista Sammartini', '20125', 80),
+('015146', 'Via Giovanni Battista Sammartini', '20125', 81),
 ('015146', 'Via Giovanni Battista Soresina', '20144', 15),
 ('015146', 'Via Giovanni Battista Torti', '20123', 3),
 ('015146', 'Via Giovanni Battista Varè', '20158', 6),
@@ -6651,9 +6665,9 @@ INSERT INTO cap_vie (codice_istat, via, cap, indirizzi) VALUES
 ('015146', 'Via Luigi Varanini', '20127', 31),
 ('015146', 'Via Luigi Vitali', '20122', 2),
 ('015146', 'Via Luigi Zoja', '20153', 1),
-('015146', 'Via Luisa Battistotti Sassi', '20133', 26),
-('015146', 'Via Luisa Sanfelice', '20137', 4);
+('015146', 'Via Luisa Battistotti Sassi', '20133', 26);
 INSERT INTO cap_vie (codice_istat, via, cap, indirizzi) VALUES
+('015146', 'Via Luisa Sanfelice', '20137', 4),
 ('015146', 'Via Lupetta', '20123', 16),
 ('015146', 'Via Mac Mahon', '20155', 9),
 ('015146', 'Via Macconago', '20141', 6),
@@ -6910,7 +6924,7 @@ INSERT INTO cap_vie (codice_istat, via, cap, indirizzi) VALUES
 ('015146', 'Via Paolo Frisi', '20129', 2),
 ('015146', 'Via Paolo Gerolamo Biumi', '20128', 24),
 ('015146', 'Via Paolo Giacometti', '20126', 3),
-('015146', 'Via Paolo Giovio', '20144', 25),
+('015146', 'Via Paolo Giovio', '20144', 31),
 ('015146', 'Via Paolo Lomazzo', '20154', 46),
 ('015146', 'Via Paolo Mantegazza', '20156', 6),
 ('015146', 'Via Paolo Marchiondi', '20122', 3),
@@ -7017,7 +7031,7 @@ INSERT INTO cap_vie (codice_istat, via, cap, indirizzi) VALUES
 ('015146', 'Via Pinerolo', '20151', 1),
 ('015146', 'Via Pinturicchio', '20133', 9),
 ('015146', 'Via Pio II', '20153', 1),
-('015146', 'Via Pio Quarto', '20123', 2),
+('015146', 'Via Pio Quarto', '20123', 3),
 ('015146', 'Via Pio Secondo', '20153', 2),
 ('015146', 'Via Pioppette', '20123', 4),
 ('015146', 'Via Pisanello', '20146', 17),
@@ -7152,9 +7166,9 @@ INSERT INTO cap_vie (codice_istat, via, cap, indirizzi) VALUES
 ('015146', 'Via Rosa Bianca', '20142', 4),
 ('015146', 'Via Rosa Luxemburg', '20158', 1),
 ('015146', 'Via Rosa Massara de Capitani', '20158', 1),
-('015146', 'Via Rosa Vergani Marelli', '20146', 7),
-('015146', 'Via Rosolino Pilo', '20129', 4);
+('015146', 'Via Rosa Vergani Marelli', '20146', 7);
 INSERT INTO cap_vie (codice_istat, via, cap, indirizzi) VALUES
+('015146', 'Via Rosolino Pilo', '20129', 5),
 ('015146', 'Via Rovato', '20132', 13),
 ('015146', 'Via Rovello', '20121', 40),
 ('015146', 'Via Rovereto', '20127', 15),
@@ -7299,7 +7313,7 @@ INSERT INTO cap_vie (codice_istat, via, cap, indirizzi) VALUES
 ('015146', 'Via Sassoferrato', '20135', 2),
 ('015146', 'Via Saverio Altamura', '20148', 4),
 ('015146', 'Via Saverio Mercadante', '20124', 11),
-('015146', 'Via Savona', '20144', 197),
+('015146', 'Via Savona', '20144', 196),
 ('015146', 'Via Scaldasole', '20123', 19),
 ('015146', 'Via Scaldasole', '20136', 1),
 ('015146', 'Via Scipio Slataper', '20125', 14),
@@ -7653,9 +7667,9 @@ INSERT INTO cap_vie (codice_istat, via, cap, indirizzi) VALUES
 ('015146', 'Via della Chiusa', '20123', 13),
 ('015146', 'Via della Commenda', '20122', 29),
 ('015146', 'Via della Ferrera', '20142', 12),
-('015146', 'Via della Ferrera', '20143', 1),
-('015146', 'Via della Giustizia', '20125', 2);
+('015146', 'Via della Ferrera', '20143', 1);
 INSERT INTO cap_vie (codice_istat, via, cap, indirizzi) VALUES
+('015146', 'Via della Giustizia', '20125', 2),
 ('015146', 'Via della Guastalla', '20122', 12),
 ('015146', 'Via della Maggiolina', '20124', 24),
 ('015146', 'Via della Moscova', '20121', 107),
@@ -8154,9 +8168,9 @@ INSERT INTO cap_vie (codice_istat, via, cap, indirizzi) VALUES
 ('022205', 'Piazzale della Pesa', '38123', 1),
 ('022205', 'Piazzetta 2 Settembre 1943', '38122', 4),
 ('022205', 'Piazzetta Anfiteatro', '38122', 1),
-('022205', 'Piazzetta Bruno Lunelli', '38122', 3),
-('022205', 'Piazzetta Filippo Foti e Edoardo Martini', '38122', 5);
+('022205', 'Piazzetta Bruno Lunelli', '38122', 3);
 INSERT INTO cap_vie (codice_istat, via, cap, indirizzi) VALUES
+('022205', 'Piazzetta Filippo Foti e Edoardo Martini', '38122', 5),
 ('022205', 'Piazzetta Luigi Negrelli', '38122', 8),
 ('022205', 'Piazzetta Michael Gaismayr', '38122', 2),
 ('022205', 'Piazzetta Nicolò Rasmo', '38122', 7),
@@ -8655,9 +8669,9 @@ INSERT INTO cap_vie (codice_istat, via, cap, indirizzi) VALUES
 ('022205', 'Via dell''Asilo', '38121', 5),
 ('022205', 'Via dell''Ora del Garda', '38121', 22),
 ('022205', 'Via della Canova', '38121', 10),
-('022205', 'Via della Ceriola', '38123', 11),
-('022205', 'Via della Cervara', '38121', 10);
+('022205', 'Via della Ceriola', '38123', 11);
 INSERT INTO cap_vie (codice_istat, via, cap, indirizzi) VALUES
+('022205', 'Via della Cervara', '38121', 10),
 ('022205', 'Via della Collina', '38121', 24),
 ('022205', 'Via della Confraternita', '38123', 2),
 ('022205', 'Via della Cooperazione', '38123', 55),
@@ -9156,9 +9170,9 @@ INSERT INTO cap_vie (codice_istat, via, cap, indirizzi) VALUES
 ('027042', 'Rio Terà dei Catecumeni', '30123', 1),
 ('027042', 'Rio Terà dei Franceschi', '30121', 1),
 ('027042', 'Riva Longa', '30141', 1),
-('027042', 'Riva San Biasio', '30122', 4),
-('027042', 'Riva degli Schiavoni', '30122', 2);
+('027042', 'Riva San Biasio', '30122', 4);
 INSERT INTO cap_vie (codice_istat, via, cap, indirizzi) VALUES
+('027042', 'Riva degli Schiavoni', '30122', 2),
 ('027042', 'Riva degli Schiavoni', '30124', 1),
 ('027042', 'Riva dei Sette Martiri', '30122', 1),
 ('027042', 'Riva del Carbon', '30124', 2),
@@ -9657,9 +9671,9 @@ INSERT INTO cap_vie (codice_istat, via, cap, indirizzi) VALUES
 ('032006', 'Galleria Arrigo Protti', '34121', 5),
 ('032006', 'Galleria Fenice', '34125', 8),
 ('032006', 'Galleria Marco Besso', '34125', 3),
-('032006', 'Largo Antonio Bertoloni (già Largo Bertolini)', '34151', 1),
-('032006', 'Largo Caduti di Nassiriya', '34142', 2);
+('032006', 'Largo Antonio Bertoloni (già Largo Bertolini)', '34151', 1);
 INSERT INTO cap_vie (codice_istat, via, cap, indirizzi) VALUES
+('032006', 'Largo Caduti di Nassiriya', '34142', 2),
 ('032006', 'Largo Città di Santos', '34135', 8),
 ('032006', 'Largo Don Francesco Bonifacio', '34125', 3),
 ('032006', 'Largo Ermete Alessandro Mario', '34123', 1),
@@ -10158,9 +10172,9 @@ INSERT INTO cap_vie (codice_istat, via, cap, indirizzi) VALUES
 ('032006', 'Via Francesco Crispi', '34126', 34),
 ('032006', 'Via Francesco Crispi', '34129', 6),
 ('032006', 'Via Francesco Denza', '34143', 13),
-('032006', 'Via Francesco Domenico Guerrazzi', '34131', 13),
-('032006', 'Via Francesco Erberti', '34144', 4);
+('032006', 'Via Francesco Domenico Guerrazzi', '34131', 13);
 INSERT INTO cap_vie (codice_istat, via, cap, indirizzi) VALUES
+('032006', 'Via Francesco Erberti', '34144', 4),
 ('032006', 'Via Francesco Filippo Inzaghi', '34149', 5),
 ('032006', 'Via Francesco Fortunio', '34141', 8),
 ('032006', 'Via Francesco Guicciardini', '34134', 3),
@@ -10659,9 +10673,9 @@ INSERT INTO cap_vie (codice_istat, via, cap, indirizzi) VALUES
 ('032006', 'Via Valdirivo', '34132', 34),
 ('032006', 'Via Valentino Pittoni', '34149', 17),
 ('032006', 'Via Valerio Festo', '34146', 5),
-('032006', 'Via Valmartinaga', '34135', 8),
-('032006', 'Via Valmaura', '34148', 55);
+('032006', 'Via Valmartinaga', '34135', 8);
 INSERT INTO cap_vie (codice_istat, via, cap, indirizzi) VALUES
+('032006', 'Via Valmaura', '34148', 55),
 ('032006', 'Via Ventiquattro Maggio', '34133', 5),
 ('032006', 'Via Venzone', '34136', 9),
 ('032006', 'Via Verrocchio', '34128', 5),
@@ -11160,9 +11174,9 @@ INSERT INTO cap_vie (codice_istat, via, cap, indirizzi) VALUES
 ('037006', 'Piazzale Atleti Azzurri d''Italia', '40141', 5),
 ('037006', 'Piazzale Camillo Baldi', '40126', 1),
 ('037006', 'Piazzale Giovanni Battista Nasalli Rocca', '40135', 3),
-('037006', 'Piazzale Giuseppe Bacchelli', '40136', 9),
-('037006', 'Piazzale Luciano Anceschi', '40141', 8);
+('037006', 'Piazzale Giuseppe Bacchelli', '40136', 9);
 INSERT INTO cap_vie (codice_istat, via, cap, indirizzi) VALUES
+('037006', 'Piazzale Luciano Anceschi', '40141', 8),
 ('037006', 'Piazzale Mario Jacchia', '40136', 5),
 ('037006', 'Piazzale San Michele in Bosco', '40136', 1),
 ('037006', 'Piazzetta Carlo Musi', '40127', 19),
@@ -11661,9 +11675,9 @@ INSERT INTO cap_vie (codice_istat, via, cap, indirizzi) VALUES
 ('037006', 'Via Fausto Coppi', '40132', 3),
 ('037006', 'Via Federico Chopin', '40133', 1),
 ('037006', 'Via Federico Venturini', '40126', 11),
-('037006', 'Via Federigo Enriques', '40139', 36),
-('037006', 'Via Federigo Guarducci', '40128', 38);
+('037006', 'Via Federigo Enriques', '40139', 36);
 INSERT INTO cap_vie (codice_istat, via, cap, indirizzi) VALUES
+('037006', 'Via Federigo Guarducci', '40128', 38),
 ('037006', 'Via Felice Battaglia', '40135', 11),
 ('037006', 'Via Felice Cavallotti', '40134', 11),
 ('037006', 'Via Felicina', '40132', 3),
@@ -12162,9 +12176,9 @@ INSERT INTO cap_vie (codice_istat, via, cap, indirizzi) VALUES
 ('037006', 'Via Napoli', '40139', 19),
 ('037006', 'Via Natalino Corazza', '40128', 20),
 ('037006', 'Via Nazario Sauro', '40121', 50),
-('037006', 'Via Niccolò Machiavelli', '40127', 27),
-('037006', 'Via Niccolò Paganini', '40137', 5);
+('037006', 'Via Niccolò Machiavelli', '40127', 27);
 INSERT INTO cap_vie (codice_istat, via, cap, indirizzi) VALUES
+('037006', 'Via Niccolò Paganini', '40137', 5),
 ('037006', 'Via Nicola Gogol', '40132', 8),
 ('037006', 'Via Nicola Zanichelli', '40128', 11),
 ('037006', 'Via Nicolò Copernico', '40133', 1),
@@ -12663,9 +12677,9 @@ INSERT INTO cap_vie (codice_istat, via, cap, indirizzi) VALUES
 ('037006', 'Via del Chiù', '40133', 39),
 ('037006', 'Via del Commercio Associato', '40127', 20),
 ('037006', 'Via del Conciatore', '40138', 6),
-('037006', 'Via del Decoratore', '40138', 3),
-('037006', 'Via del Faggiolo', '40132', 129);
+('037006', 'Via del Decoratore', '40138', 3);
 INSERT INTO cap_vie (codice_istat, via, cap, indirizzi) VALUES
+('037006', 'Via del Faggiolo', '40132', 129),
 ('037006', 'Via del Fico', '40126', 4),
 ('037006', 'Via del Fonditore', '40138', 33),
 ('037006', 'Via del Forte', '40136', 1),
@@ -13164,9 +13178,9 @@ INSERT INTO cap_vie (codice_istat, via, cap, indirizzi) VALUES
 ('042002', 'Via Luigi Pirandello', '60128', 1),
 ('042002', 'Via Luigi Ruggeri', '60131', 12),
 ('042002', 'Via Macerata', '60125', 1),
-('042002', 'Via Macerata', '60128', 3),
-('042002', 'Via Maestri del Lavoro', '60131', 3);
+('042002', 'Via Macerata', '60128', 3);
 INSERT INTO cap_vie (codice_istat, via, cap, indirizzi) VALUES
+('042002', 'Via Maestri del Lavoro', '60131', 3),
 ('042002', 'Via Magenta', '60121', 4),
 ('042002', 'Via Manfredo Fanti', '60121', 4),
 ('042002', 'Via Marcello Marini', '60125', 6),
@@ -13665,9 +13679,9 @@ INSERT INTO cap_vie (codice_istat, via, cap, indirizzi) VALUES
 ('048017', 'Via Michele Mercati', '50139', 2),
 ('048017', 'Via Montanara', '50131', 1),
 ('048017', 'Via Montebello', '50123', 2),
-('048017', 'Via Nazionale', '50123', 10),
-('048017', 'Via Novoli', '50127', 1);
+('048017', 'Via Nazionale', '50123', 10);
 INSERT INTO cap_vie (codice_istat, via, cap, indirizzi) VALUES
+('048017', 'Via Novoli', '50127', 1),
 ('048017', 'Via Odorico Da Pordenone', '50127', 1),
 ('048017', 'Via Orsanmichele', '50123', 1),
 ('048017', 'Via Ottavio Rinuccini', '50144', 1),
@@ -13681,7 +13695,7 @@ INSERT INTO cap_vie (codice_istat, via, cap, indirizzi) VALUES
 ('048017', 'Via Pienza', '50142', 39),
 ('048017', 'Via Pier Antonio Micheli', '50121', 1),
 ('048017', 'Via Piero Cironi', '50134', 1),
-('048017', 'Via Pietrapiana', '50121', 2),
+('048017', 'Via Pietrapiana', '50121', 3),
 ('048017', 'Via Pietrapiana', '50122', 1),
 ('048017', 'Via Pietro Carnesecchi', '50131', 1),
 ('048017', 'Via Pietro Carnesecchi', '50137', 1),
@@ -14166,9 +14180,9 @@ INSERT INTO cap_vie (codice_istat, via, cap, indirizzi) VALUES
 ('054039', 'Via Bartolo', '06122', 2),
 ('054039', 'Via Battista Pergolesi', '06132', 6),
 ('054039', 'Via Beata Angela da Foligno', '06128', 2),
-('054039', 'Via Bellocchio', '06128', 1),
-('054039', 'Via Benedetta', '06123', 2);
+('054039', 'Via Bellocchio', '06128', 1);
 INSERT INTO cap_vie (codice_istat, via, cap, indirizzi) VALUES
+('054039', 'Via Benedetta', '06123', 2),
 ('054039', 'Via Boncambi', '06121', 1),
 ('054039', 'Via Boncambi', '06123', 1),
 ('054039', 'Via Bonfigli', '06126', 1),
@@ -14472,8 +14486,6 @@ INSERT INTO cap_vie (codice_istat, via, cap, indirizzi) VALUES
 ('058091', 'Borgo Pio', '00193', 27),
 ('058091', 'Borgo Santo Spirito', '00193', 25),
 ('058091', 'Campo de'' Fiori', '00186', 3),
-('058091', 'Capo Spartivento', '00122', 6),
-('058091', 'Capo di Gallo', '00122', 6),
 ('058091', 'Circonvallazione Appia', '00179', 8),
 ('058091', 'Circonvallazione Appia', '00183', 48),
 ('058091', 'Circonvallazione Casilina', '00176', 82),
@@ -14668,6 +14680,7 @@ INSERT INTO cap_vie (codice_istat, via, cap, indirizzi) VALUES
 ('058091', 'Lungomare Lutazio Catulo', '00122', 4),
 ('058091', 'Lungomare Paolo Toscanelli', '00121', 17),
 ('058091', 'Lungomare Paolo Toscanelli', '00122', 8),
+('058091', 'Lungomare duca degli Abruzzi', '00121', 1),
 ('058091', 'Lungotevere Arnaldo da Brescia', '00196', 6);
 INSERT INTO cap_vie (codice_istat, via, cap, indirizzi) VALUES
 ('058091', 'Lungotevere Aventino', '00153', 3),
@@ -15687,19 +15700,21 @@ INSERT INTO cap_vie (codice_istat, via, cap, indirizzi) VALUES
 ('058091', 'Via Capizzi', '00132', 16),
 ('058091', 'Via Capo Bonifati', '00122', 43),
 ('058091', 'Via Capo Carbonara', '00122', 11),
-('058091', 'Via Capo Dell''argentiera', '00122', 7),
+('058091', 'Via Capo Dell''argentiera', '00122', 6),
+('058091', 'Via Capo Di Gallo', '00122', 6),
 ('058091', 'Via Capo Linaro', '00122', 10),
 ('058091', 'Via Capo Mannu', '00122', 22),
 ('058091', 'Via Capo Passero', '00122', 2),
 ('058091', 'Via Capo Poro', '00122', 23),
 ('058091', 'Via Capo Rizzuto', '00122', 18),
 ('058091', 'Via Capo Scalea', '00122', 19),
-('058091', 'Via Capo Spartivento', '00122', 20),
+('058091', 'Via Capo Spartivento', '00122', 26),
 ('058091', 'Via Capo Sperone', '00122', 5),
 ('058091', 'Via Capo Tindari', '00122', 21),
 ('058091', 'Via Capo Zafferano', '00122', 21),
 ('058091', 'Via Capo d''Africa', '00184', 3),
 ('058091', 'Via Capo d''Orlando', '00132', 4),
+('058091', 'Via Capo dell''Argentiera', '00122', 1),
 ('058091', 'Via Capo delle Armi', '00122', 4),
 ('058091', 'Via Capo delle Colonne', '00122', 9),
 ('058091', 'Via Capo di Ferro', '00186', 1),
@@ -15979,6 +15994,7 @@ INSERT INTO cap_vie (codice_istat, via, cap, indirizzi) VALUES
 ('058091', 'Via Dario Niccodemi', '00137', 4),
 ('058091', 'Via Decio Azzolino', '00144', 1),
 ('058091', 'Via Decio Azzolino', '00168', 2),
+('058091', 'Via Decio Filipponi', '00136', 1),
 ('058091', 'Via Decollatura', '00118', 29),
 ('058091', 'Via Dei Lucilii', '00122', 28),
 ('058091', 'Via Dei Palischermi', '00122', 4),
@@ -16168,11 +16184,11 @@ INSERT INTO cap_vie (codice_istat, via, cap, indirizzi) VALUES
 ('058091', 'Via Federico Caprilli', '00191', 1),
 ('058091', 'Via Federico Cassitto', '00134', 1),
 ('058091', 'Via Federico Cesi', '00193', 4),
-('058091', 'Via Federico Confalonieri', '00195', 8),
+('058091', 'Via Federico Confalonieri', '00195', 8);
+INSERT INTO cap_vie (codice_istat, via, cap, indirizzi) VALUES
 ('058091', 'Via Federico De Roberto', '00137', 2),
 ('058091', 'Via Federico Delpino', '00171', 3),
-('058091', 'Via Federico Enriques', '00146', 1);
-INSERT INTO cap_vie (codice_istat, via, cap, indirizzi) VALUES
+('058091', 'Via Federico Enriques', '00146', 1),
 ('058091', 'Via Federico Faruffini', '00173', 36),
 ('058091', 'Via Federico Filippini', '00123', 1),
 ('058091', 'Via Federico Nansen', '00154', 1),
@@ -16377,8 +16393,7 @@ INSERT INTO cap_vie (codice_istat, via, cap, indirizzi) VALUES
 ('058091', 'Via Galeazzo Sommi Picenardi', '00123', 1),
 ('058091', 'Via Galilei', '00185', 1),
 ('058091', 'Via Gallarate', '00182', 8),
-('058091', 'Via Galli Della Mantica', '00122', 13),
-('058091', 'Via Galli della Mantica', '00122', 1),
+('058091', 'Via Galli della Mantica', '00122', 14),
 ('058091', 'Via Gallia', '00183', 63),
 ('058091', 'Via Galvani', '00153', 13),
 ('058091', 'Via Gargano', '00141', 2),
@@ -16670,10 +16685,10 @@ INSERT INTO cap_vie (codice_istat, via, cap, indirizzi) VALUES
 ('058091', 'Via Guglielmo Albimonte', '00176', 11),
 ('058091', 'Via Guglielmo Calderini', '00196', 4),
 ('058091', 'Via Guglielmo Ciamarra', '00154', 4),
-('058091', 'Via Guglielmo Girardi', '00166', 2),
-('058091', 'Via Guglielmo Massaia', '00154', 2),
-('058091', 'Via Guglielmo Mengarini', '00149', 4);
+('058091', 'Via Guglielmo Girardi', '00166', 2);
 INSERT INTO cap_vie (codice_istat, via, cap, indirizzi) VALUES
+('058091', 'Via Guglielmo Massaia', '00154', 2),
+('058091', 'Via Guglielmo Mengarini', '00149', 4),
 ('058091', 'Via Guglielmo Pepe', '00185', 8),
 ('058091', 'Via Guglielmo Saliceto', '00161', 1),
 ('058091', 'Via Guglielmo degli Ubertini', '00176', 47),
@@ -17171,10 +17186,10 @@ INSERT INTO cap_vie (codice_istat, via, cap, indirizzi) VALUES
 ('058091', 'Via Nocera Umbra', '00181', 51),
 ('058091', 'Via Nola', '00182', 1),
 ('058091', 'Via Nomentana', '00137', 53),
-('058091', 'Via Nomentana', '00141', 71),
-('058091', 'Via Nomentana', '00156', 7),
-('058091', 'Via Nomentana', '00161', 7);
+('058091', 'Via Nomentana', '00141', 71);
 INSERT INTO cap_vie (codice_istat, via, cap, indirizzi) VALUES
+('058091', 'Via Nomentana', '00156', 7),
+('058091', 'Via Nomentana', '00161', 7),
 ('058091', 'Via Nomentana', '00162', 7),
 ('058091', 'Via Nomentana', '00198', 40),
 ('058091', 'Via Nomentana', '00199', 5),
@@ -17464,13 +17479,12 @@ INSERT INTO cap_vie (codice_istat, via, cap, indirizzi) VALUES
 ('058091', 'Via Raffaele Balestra', '00152', 2),
 ('058091', 'Via Raffaele Battistini', '00151', 13),
 ('058091', 'Via Raffaele Costi', '00155', 31),
-('058091', 'Via Raffaele De Cosa', '00122', 1),
+('058091', 'Via Raffaele De Cosa', '00122', 2),
 ('058091', 'Via Raffaele Garofalo', '00173', 85),
 ('058091', 'Via Raffaele Paolucci', '00152', 5),
 ('058091', 'Via Raffaele Persichetti', '00153', 1),
 ('058091', 'Via Raffaele Rossetti', '00136', 1),
 ('058091', 'Via Raffaele de Cesare', '00179', 16),
-('058091', 'Via Raffaele de Cosa,', '00122', 1),
 ('058091', 'Via Raffaella La Crociera', '00133', 17),
 ('058091', 'Via Raffaello Giovagnoli', '00152', 1),
 ('058091', 'Via Raffaello Nasini', '00156', 1),
@@ -17673,9 +17687,9 @@ INSERT INTO cap_vie (codice_istat, via, cap, indirizzi) VALUES
 ('058091', 'Via Sebastiano Veniero', '00192', 13),
 ('058091', 'Via Sebastiano Vinci', '00168', 2),
 ('058091', 'Via Sebastiano Ziani', '00136', 1),
-('058091', 'Via Selinunte', '00174', 3),
-('058091', 'Via Senofane', '00124', 46);
+('058091', 'Via Selinunte', '00174', 3);
 INSERT INTO cap_vie (codice_istat, via, cap, indirizzi) VALUES
+('058091', 'Via Senofane', '00124', 46),
 ('058091', 'Via Senofane', '00125', 1),
 ('058091', 'Via Sequals', '00188', 1),
 ('058091', 'Via Seravezza', '00149', 1),
@@ -18174,9 +18188,9 @@ INSERT INTO cap_vie (codice_istat, via, cap, indirizzi) VALUES
 ('058091', 'Via dei Gracchi', '00192', 26),
 ('058091', 'Via dei Greci', '00187', 3),
 ('058091', 'Via dei Larici', '00171', 1),
-('058091', 'Via dei Laterani', '00184', 3),
-('058091', 'Via dei Laterensi', '00174', 4);
+('058091', 'Via dei Laterani', '00184', 3);
 INSERT INTO cap_vie (codice_istat, via, cap, indirizzi) VALUES
+('058091', 'Via dei Laterensi', '00174', 4),
 ('058091', 'Via dei Latini', '00185', 30),
 ('058091', 'Via dei Leutari', '00186', 1),
 ('058091', 'Via dei Levii', '00174', 2),
@@ -18675,9 +18689,9 @@ INSERT INTO cap_vie (codice_istat, via, cap, indirizzi) VALUES
 ('058091', 'Via dello Scalo di Settebagni', '00138', 2),
 ('058091', 'Via dello Sparviero', '00169', 13),
 ('058091', 'Via dello Statuto', '00185', 81),
-('058091', 'Via di Acilia', '00125', 45),
-('058091', 'Via di Acqua Acetosa Ostiense', '00143', 3);
+('058091', 'Via di Acilia', '00125', 45);
 INSERT INTO cap_vie (codice_istat, via, cap, indirizzi) VALUES
+('058091', 'Via di Acqua Acetosa Ostiense', '00143', 3),
 ('058091', 'Via di Acqua Bullicante', '00177', 146),
 ('058091', 'Via di Acquafredda', '00166', 1),
 ('058091', 'Via di Acque Salvie', '00142', 1),
@@ -19176,9 +19190,9 @@ INSERT INTO cap_vie (codice_istat, via, cap, indirizzi) VALUES
 ('058091', 'Viale delle Repubbliche Marinare', '00121', 2),
 ('058091', 'Viale delle Scienze', '00185', 5),
 ('058091', 'Viale dello Scalo San Lorenzo', '00159', 1),
-('058091', 'Viale dello Scalo San Lorenzo', '00185', 8),
-('058091', 'Viale di Castel Porziano', '00124', 2);
+('058091', 'Viale dello Scalo San Lorenzo', '00185', 8);
 INSERT INTO cap_vie (codice_istat, via, cap, indirizzi) VALUES
+('058091', 'Viale di Castel Porziano', '00124', 2),
 ('058091', 'Viale di Porta Ardeatina', '00154', 23),
 ('058091', 'Viale di Porta Tiburtina', '00185', 30),
 ('058091', 'Viale di San Paolo', '00146', 2),
@@ -19677,9 +19691,9 @@ INSERT INTO cap_vie (codice_istat, via, cap, indirizzi) VALUES
 ('063049', 'Via Paolo Emilio Imbriani', '80133', 6),
 ('063049', 'Via Partenope', '80121', 6),
 ('063049', 'Via Pasquale Scura', '80134', 3),
-('063049', 'Via Pasquale Stanislao Mancini', '80139', 2),
-('063049', 'Via Piave', '80123', 1);
+('063049', 'Via Pasquale Stanislao Mancini', '80139', 2);
 INSERT INTO cap_vie (codice_istat, via, cap, indirizzi) VALUES
+('063049', 'Via Piave', '80123', 1),
 ('063049', 'Via Pietrarsa', '80146', 2),
 ('063049', 'Via Pietro Colletta', '80139', 5),
 ('063049', 'Via Pietro Giannone', '80041', 1),
@@ -20178,9 +20192,9 @@ INSERT INTO cap_vie (codice_istat, via, cap, indirizzi) VALUES
 ('072006', 'Via Giuseppe Fanelli', '70131', 1),
 ('072006', 'Via Giuseppe Forges Davanzati', '70121', 41),
 ('072006', 'Via Giuseppe Laudisi', '70121', 4),
-('072006', 'Via Giuseppe Massari in Santo Spirito', '70127', 5),
-('072006', 'Via Giuseppe Mazzini', '70126', 1);
+('072006', 'Via Giuseppe Massari in Santo Spirito', '70127', 5);
 INSERT INTO cap_vie (codice_istat, via, cap, indirizzi) VALUES
+('072006', 'Via Giuseppe Mazzini', '70126', 1),
 ('072006', 'Via Giuseppe Mazzini', '70127', 1),
 ('072006', 'Via Giuseppe Palmieri', '70125', 1),
 ('072006', 'Via Giuseppe Papalia', '70126', 1),
@@ -20679,9 +20693,9 @@ INSERT INTO cap_vie (codice_istat, via, cap, indirizzi) VALUES
 ('082053', 'Via Francesco Lo Jacono', '90144', 2),
 ('082053', 'Via Francesco Maria Alias', '90145', 1),
 ('082053', 'Via Francesco Maurolico', '90127', 2),
-('082053', 'Via Francesco Paolo di Blasi', '90144', 2),
-('082053', 'Via Francesco Porcelli', '90128', 1);
+('082053', 'Via Francesco Paolo di Blasi', '90144', 2);
 INSERT INTO cap_vie (codice_istat, via, cap, indirizzi) VALUES
+('082053', 'Via Francesco Porcelli', '90128', 1),
 ('082053', 'Via Francesco Speciale', '90129', 3),
 ('082053', 'Via Francesco Vermiglio', '90129', 2),
 ('082053', 'Via G. Stazzone', '90145', 2),
@@ -21180,9 +21194,9 @@ INSERT INTO cap_vie (codice_istat, via, cap, indirizzi) VALUES
 ('118006', 'Via Giuseppe Garibaldi', '09127', 2),
 ('118006', 'Via Giuseppe Manno', '09124', 6),
 ('118006', 'Via Giuseppe Mercalli', '09129', 1),
-('118006', 'Via Giuseppe Peretti', '09121', 2),
-('118006', 'Via Giuseppe Peretti', '09134', 2);
+('118006', 'Via Giuseppe Peretti', '09121', 2);
 INSERT INTO cap_vie (codice_istat, via, cap, indirizzi) VALUES
+('118006', 'Via Giuseppe Peretti', '09134', 2),
 ('118006', 'Via Goffredo Mameli', '09123', 10),
 ('118006', 'Via Goffredo Mameli', '09124', 5),
 ('118006', 'Via Goito', '09123', 1),

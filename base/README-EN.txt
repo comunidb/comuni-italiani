@@ -1,6 +1,6 @@
 COMUNIDB: ITALIAN MUNICIPALITIES DATABASE (BASE)
 
-Release of 5 December 2026: 20 municipalities (comuni), 384 municipality/postal code pairs,
+Release of 6 December 2026: 20 municipalities (comuni), 384 municipality/postal code pairs,
 20 provinces, 20 regions. https://comunidb.it/en/
 
 The column names and the place names are Italian, as in the official sources. This file says what
