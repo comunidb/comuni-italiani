@@ -4,8 +4,8 @@ Release of 6 December 2026: 20 municipalities (comuni), 384 municipality/postal 
 20 provinces, 20 regions. https://comunidb.it/en/
 
 The column names and the place names are Italian, as in the official sources. This file says what
-each column means. Sources and licences are in ATTRIBUZIONI.txt (Italian); a summary in English is
-at the end of this file.
+each column means; the sources and licences are at the end. The same text in Italian is
+GUIDA-E-LICENZE.txt, which prevails in case of any difference.
 
 
 FILES
@@ -15,8 +15,10 @@ json/         the same tables in JSON: each file is an array of objects, one per
 comunidb.xlsx the same tables in Excel, one sheet per table
 comunidb.sql  CREATE TABLE and INSERT statements for PostgreSQL, MySQL, MariaDB and SQLite
 
-CSV files are UTF-8 with a BOM (they open correctly in Excel) and comma-separated. Every code
-(ISTAT, cadastral, postal code, province, region) is text, so leading zeros survive: 015146, 00124.
+CSV files are UTF-8 with a BOM and comma-separated. Every code (ISTAT, cadastral, postal code,
+province, region) is written as text with its leading zeros: 015146, 00124. Excel drops those zeros
+when it opens a CSV directly: use comunidb.xlsx, or import the CSV with the code columns set to
+Text.
 
 
 TABLE comuni: one row per municipality
@@ -67,8 +69,29 @@ province           Number of provinces
 comuni             Number of municipalities
 
 
-SOURCES AND LICENCES (summary of ATTRIBUZIONI.txt)
+SOURCES AND LICENCES
 
-ISTAT and IndicePA data: CC BY 4.0. Tables derived from OpenStreetMap (table cap): (c) OpenStreetMap
-contributors, ODbL 1.0; they stay under the ODbL when redistributed. Provided as is, without
-warranty of completeness or accuracy.
+This section translates the sources and licences of GUIDA-E-LICENZE.txt into English;
+in case of any difference, the Italian text prevails.
+
+This archive is built from public sources. The sources and their licences:
+
+- ISTAT (Istituto Nazionale di Statistica, the Italian National Institute of Statistics): list of the
+  municipalities (SITUAS), population by age and sex, administrative boundaries, localities and the 2021
+  census (Basi territoriali). Licence Creative Commons Attribution 4.0 (CC BY 4.0).
+  https://www.istat.it
+  ISTAT, Variazioni amministrative e territoriali dei comuni dal 1991 (administrative and territorial
+  changes of the municipalities since 1991), licence CC BY 4.0.
+- IndicePA (Agenzia per l'Italia Digitale, the Agency for Digital Italy): PEC (certified email), email,
+  address and website of public bodies.
+  Licence Creative Commons Attribution 4.0 (CC BY 4.0). https://www.indicepa.gov.it
+- OpenStreetMap: postal codes (CAP) of the municipalities with several postal codes and postal codes by
+  street; in the Aggiornato Pro plan, neighbourhoods and zones by postal code (table cap_zone) of the cities
+  listed on https://comunidb.it/dati: a postal code with no rows has no neighbourhood data.
+  © OpenStreetMap contributors.
+  Open Database License (ODbL) 1.0: https://www.openstreetmap.org/copyright
+  The tables derived from OpenStreetMap (postal codes, postal codes by street, neighbourhoods and zones by
+  postal code) stay under the ODbL licence: whoever receives them may redistribute them on the terms of
+  the ODbL.
+
+The data are provided as is, without warranty of completeness or accuracy.

@@ -19,9 +19,10 @@ colonna.
 | `aggiornato/` | Aggiornato | 61 | 39 euro all'anno |
 | `aggiornato-pro/` | Aggiornato Pro | 102 | 79 euro all'anno |
 
-Ogni cartella ha i file nei formati del suo piano (CSV, JSON, Excel e SQL; in Aggiornato Pro anche i confini GeoJSON),
-`ATTRIBUZIONI.txt` con fonti e licenze e `README-EN.txt` con il significato di ogni colonna. `LEGGIMI.txt` (e `README.txt`
-in inglese), qui nella cartella principale, elenca per piano le colonne che aggiunge.
+Ogni cartella ha i file nei formati del suo piano (CSV, JSON, Excel e SQL; in Aggiornato Pro anche i confini GeoJSON)
+e `GUIDA-E-LICENZE.txt` con il significato di ogni colonna, le fonti e le licenze (`GUIDE-AND-LICENSES.txt` in inglese).
+`GUIDA-E-LICENZE.txt` (e `GUIDE-AND-LICENSES.txt` in inglese), qui nella cartella principale, elenca per piano le colonne
+che aggiunge.
 
 I CSV sono in UTF-8 con BOM (si aprono correttamente in Excel), separati da virgola. I codici (ISTAT, CAP, provincia,
 regione) sono testo: mantengono gli zeri iniziali. Le schede di ogni comune e di ogni CAP si consultano gratis su
@@ -30,7 +31,7 @@ regione) sono testo: mantengono gli zeri iniziali. Le schede di ogni comune e di
 ## Fonti e licenze
 
 - **ISTAT**, **IndicePA** (AgID), Protezione Civile, ISPRA, MEF, Ministero dell'Interno e le altre fonti ufficiali:
-  CC BY 4.0 o IODL 2.0, indicate in `ATTRIBUZIONI.txt` di ogni cartella; il reddito imponibile medio del MEF
+  CC BY 4.0 o IODL 2.0, indicate in `GUIDA-E-LICENZE.txt` di ogni cartella; il reddito imponibile medio del MEF
   (Aggiornato Pro) è CC BY 3.0 IT.
 - **OpenStreetMap**: CAP dei comuni con più CAP. © OpenStreetMap contributors, ODbL 1.0: la tabella `cap` resta sotto ODbL
   e si può ridistribuire alle sue condizioni.
@@ -58,15 +59,17 @@ Edition of **6 December 2026**, fixed: rebuilt on 1 January of every year and wh
 | `aggiornato/` | Aggiornato | 61 | 39 euro a year |
 | `aggiornato-pro/` | Aggiornato Pro | 102 | 79 euro a year |
 
-Every folder holds the files in its plan's formats (CSV, JSON, Excel and SQL; Aggiornato Pro adds GeoJSON boundaries),
-`ATTRIBUZIONI.txt` (sources and licences, Italian) and `README-EN.txt` describing every column in English. CSV files are UTF-8
+Every folder holds the files in its plan's formats (CSV, JSON, Excel and SQL; Aggiornato Pro adds GeoJSON boundaries)
+and `GUIDE-AND-LICENSES.txt`, describing every column in English and giving the sources and licences in full (the Italian
+`GUIDA-E-LICENZE.txt` prevails in case of any difference). At the top, `GUIDE-AND-LICENSES.txt` lists the columns each plan
+adds. CSV files are UTF-8
 with a BOM and comma-separated; codes (ISTAT, postal code, province, region) are text and keep their leading zeros.
 Column names are Italian.
 
 ### Sources and licences
 
 - **ISTAT**, **IndicePA** (AgID), Protezione Civile, ISPRA, MEF, the Ministry of the Interior and other official sources:
-  CC BY 4.0 or IODL 2.0, listed in each folder's `ATTRIBUZIONI.txt`; the MEF average taxable income (Aggiornato Pro)
+  CC BY 4.0 or IODL 2.0, listed in each folder's `GUIDE-AND-LICENSES.txt`; the MEF average taxable income (Aggiornato Pro)
   is CC BY 3.0 IT.
 - **OpenStreetMap**: postal codes of the municipalities with several. © OpenStreetMap contributors, ODbL 1.0: the `cap`
   table stays under the ODbL and may be redistributed on its terms.

@@ -1,0 +1,89 @@
+COMUNIDB: DATABASE DEI COMUNI ITALIANI (BASE)
+
+Aggiornamento del 6 dicembre 2026: 20 comuni, 384 coppie comune/CAP,
+20 province, 20 regioni. https://comunidb.it/
+
+I nomi delle colonne e dei luoghi sono in italiano, come nelle fonti ufficiali. Questo file spiega
+che cosa contiene ogni colonna; in fondo ci sono le fonti e le licenze. Lo stesso testo in inglese è
+in GUIDE-AND-LICENSES.txt; in caso di differenze prevale il testo italiano.
+
+
+FILE
+
+csv/          un file CSV per tabella: comuni, cap, province, regioni
+json/         le stesse tabelle in JSON: ogni file è un array di oggetti, uno per riga
+comunidb.xlsx le stesse tabelle in Excel, un foglio per tabella
+comunidb.sql  istruzioni CREATE TABLE e INSERT per PostgreSQL, MySQL, MariaDB e SQLite
+
+I file CSV sono in UTF-8 con BOM e separati da virgole. Ogni codice (ISTAT, catastale, CAP,
+provincia, regione) è scritto come testo con i suoi zeri iniziali: 015146, 00124. Excel toglie
+quegli zeri quando apre direttamente un CSV: usa comunidb.xlsx, oppure importa il CSV impostando le
+colonne dei codici come Testo.
+
+
+TABELLA comuni: una riga per comune
+
+codice_istat       Codice ISTAT del comune (6 cifre, testo)
+comune             Denominazione del comune
+codice_catastale   Codice catastale (Belfiore), quello usato nel codice fiscale
+codice_fiscale     Codice fiscale del comune
+sigla_provincia    Sigla della provincia, come si scrive negli indirizzi (MI, VE)
+codice_provincia   Codice ISTAT della provincia
+provincia          Provincia, città metropolitana o unità equivalente
+codice_regione     Codice ISTAT della regione
+regione            Denominazione della regione
+ripartizione       Ripartizione geografica ISTAT (Nord-ovest, Nord-est, Centro, Sud, Isole)
+nuts3              Codice NUTS 3 (Eurostat)
+cap                Tutti i CAP del comune: una lista in JSON, separati da virgole in CSV, Excel e SQL
+multi_cap          true se il comune ha più CAP (tutti nella tabella cap)
+pec                Indirizzo PEC del comune (da IndicePA)
+email              Indirizzo email istituzionale
+indirizzo          Indirizzo della sede del comune
+cap_sede           CAP dell'indirizzo della sede
+sito_web           Sito web del comune
+
+
+TABELLA cap: una riga per comune e CAP
+
+codice_istat       Codice ISTAT del comune (collega la tabella comuni)
+cap                Un CAP del comune
+
+
+TABELLA province: una riga per provincia
+
+codice_provincia   Codice ISTAT della provincia
+sigla_provincia    Sigla della provincia
+provincia          Provincia, città metropolitana o unità equivalente
+tipo_uts           Tipo di unità territoriale sovracomunale ISTAT (codice)
+codice_regione     Codice ISTAT della regione
+regione            Denominazione della regione
+comuni             Numero di comuni
+
+
+TABELLA regioni: una riga per regione
+
+codice_regione     Codice ISTAT della regione
+regione            Denominazione della regione
+ripartizione       Ripartizione geografica ISTAT
+province           Numero di province
+comuni             Numero di comuni
+
+
+ATTRIBUZIONI E LICENZE
+
+Questo archivio è costruito a partire da fonti pubbliche. Le fonti e le loro licenze:
+
+- ISTAT (Istituto Nazionale di Statistica): elenco dei comuni (SITUAS), popolazione per età e
+  sesso, confini amministrativi, località e censimento 2021 (Basi territoriali). Licenza Creative Commons Attribuzione 4.0 (CC BY 4.0).
+  https://www.istat.it
+  ISTAT, Variazioni amministrative e territoriali dei comuni dal 1991, licenza CC BY 4.0.
+- IndicePA (Agenzia per l'Italia Digitale): PEC, email, indirizzo e sito web degli enti.
+  Licenza Creative Commons Attribuzione 4.0 (CC BY 4.0). https://www.indicepa.gov.it
+- OpenStreetMap: CAP dei comuni con più CAP e CAP per via; nel piano Aggiornato Pro, quartieri e
+  zone per CAP (tabella cap_zone) delle città elencate su https://comunidb.it/dati: un CAP senza
+  righe non ha dati sui quartieri. © OpenStreetMap contributors.
+  Open Database License (ODbL) 1.0: https://www.openstreetmap.org/copyright
+  Le tabelle derivate da OpenStreetMap (CAP, CAP per via, quartieri e zone per CAP) restano sotto
+  licenza ODbL: chi le riceve può ridistribuirle alle condizioni della ODbL.
+
+I dati sono forniti così come sono, senza garanzia di completezza o esattezza.

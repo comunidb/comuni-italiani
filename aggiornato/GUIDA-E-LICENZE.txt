@@ -1,0 +1,158 @@
+COMUNIDB: DATABASE DEI COMUNI ITALIANI (AGGIORNATO)
+
+Aggiornamento del 6 dicembre 2026: 20 comuni, 384 coppie comune/CAP,
+20 province, 20 regioni. https://comunidb.it/
+
+I nomi delle colonne e dei luoghi sono in italiano, come nelle fonti ufficiali. Questo file spiega
+che cosa contiene ogni colonna; in fondo ci sono le fonti e le licenze. Lo stesso testo in inglese è
+in GUIDE-AND-LICENSES.txt; in caso di differenze prevale il testo italiano.
+
+
+FILE
+
+csv/          un file CSV per tabella: comuni, cap, province, regioni, frazioni, localita_produttive
+json/         le stesse tabelle in JSON: ogni file è un array di oggetti, uno per riga
+comunidb.xlsx le stesse tabelle in Excel, un foglio per tabella
+comunidb.sql  istruzioni CREATE TABLE e INSERT per PostgreSQL, MySQL, MariaDB e SQLite
+
+I file CSV sono in UTF-8 con BOM e separati da virgole. Ogni codice (ISTAT, catastale, CAP,
+provincia, regione) è scritto come testo con i suoi zeri iniziali: 015146, 00124. Excel toglie
+quegli zeri quando apre direttamente un CSV: usa comunidb.xlsx, oppure importa il CSV impostando le
+colonne dei codici come Testo.
+
+
+TABELLA comuni: una riga per comune
+
+codice_istat                  Codice ISTAT del comune (6 cifre, testo)
+comune                        Denominazione del comune
+codice_catastale              Codice catastale (Belfiore), quello usato nel codice fiscale
+codice_fiscale                Codice fiscale del comune
+sigla_provincia               Sigla della provincia, come si scrive negli indirizzi (MI, VE)
+codice_provincia              Codice ISTAT della provincia
+provincia                     Provincia, città metropolitana o unità equivalente
+codice_regione                Codice ISTAT della regione
+regione                       Denominazione della regione
+ripartizione                  Ripartizione geografica ISTAT (Nord-ovest, Nord-est, Centro, Sud, Isole)
+nuts3                         Codice NUTS 3 (Eurostat)
+cap                           Tutti i CAP del comune: una lista in JSON, separati da virgole in CSV, Excel e SQL
+multi_cap                     true se il comune ha più CAP (tutti nella tabella cap)
+pec                           Indirizzo PEC del comune (da IndicePA)
+email                         Indirizzo email istituzionale
+indirizzo                     Indirizzo della sede del comune
+cap_sede                      CAP dell'indirizzo della sede
+sito_web                      Sito web del comune
+popolazione                   Popolazione residente alla data in popolazione_data
+popolazione_data              Data di riferimento di popolazione, maschi, femmine, eta_media e quota_65_piu (data ISO)
+superficie_kmq                Superficie del territorio comunale in chilometri quadrati
+latitudine                    Latitudine del baricentro del territorio comunale, in gradi decimali (WGS84)
+longitudine                   Longitudine del baricentro del territorio comunale, in gradi decimali (WGS84)
+patrono                       Santo patrono (Wikidata)
+patrono_festa                 Giorno della festa liturgica del santo patrono (vuoto quando le fonti non indicano un'unica data)
+maschi                        Residenti uomini alla data in popolazione_data
+femmine                       Residenti donne alla data in popolazione_data
+eta_media                     Età media dei residenti, in anni (convenzione ISTAT)
+quota_65_piu                  Percentuale di residenti con 65 anni e più
+popolazione_2022              Popolazione residente al 1° gennaio 2022, per confronto (vuoto per i comuni il cui territorio è cambiato dal 2022 in poi: fusioni, incorporazioni)
+altitudine_centro             Altitudine in metri del centro principale del comune (ISTAT, 2021)
+residenti_centro_2021         Residenti del centro principale, censimento 2021
+famiglie_centro_2021          Famiglie del centro principale, censimento 2021
+abitazioni_centro_2021        Abitazioni del centro principale, censimento 2021
+edifici_centro_2021           Edifici residenziali del centro principale, censimento 2021
+residenti_case_sparse_2021    Residenti delle case sparse fuori dai centri, censimento 2021
+famiglie_case_sparse_2021     Famiglie delle case sparse, censimento 2021
+abitazioni_case_sparse_2021   Abitazioni delle case sparse, censimento 2021
+edifici_case_sparse_2021      Edifici residenziali delle case sparse, censimento 2021
+prefisso                      Prefisso telefonico (Wikidata; due, separati da "; ", per i comuni divisi fra due distretti); vuoto quando la fonte non ne indica uno valido
+capoluogo_provincia           true se il comune è capoluogo di provincia
+capoluogo                     Il capoluogo più vicino della provincia del comune
+distanza_capoluogo_km         Distanza in linea d'aria da quel capoluogo, in km fra i baricentri dei due territori, arrotondata, almeno 1
+zona_sismica                  Zona sismica del comune (Protezione Civile), da 1 (pericolosità più alta) a 4 (più bassa), con le sottozone regionali come 2A o 3S scritte dalla fonte
+zona_sismica_data             Data dell'aggiornamento dell'elenco della Protezione Civile da cui viene la zona sismica
+frane_area_p3p4_pct           Quota del territorio del comune in pericolosità da frana elevata e molto elevata (P3 e P4), in percentuale (ISPRA IdroGEO, mosaicatura 2024)
+frane_residenti_p3p4_pct      Quota dei residenti (censimento 2021) nelle aree a pericolosità da frana elevata e molto elevata, in percentuale
+alluvioni_area_p2_pct         Quota del territorio del comune in pericolosità idraulica media (P2), in percentuale (ISPRA IdroGEO, mosaicatura 2020)
+alluvioni_residenti_p2_pct    Quota dei residenti (censimento 2011) nelle aree a pericolosità idraulica media, in percentuale
+alluvioni_area_p3_pct         Quota del territorio del comune in pericolosità idraulica elevata (P3), in percentuale; vuota dove l'ISPRA non l'ha mappata
+alluvioni_residenti_p3_pct    Quota dei residenti (censimento 2011) nelle aree a pericolosità idraulica elevata, in percentuale; vuota dove l'ISPRA non l'ha mappata
+sindaco                       Sindaco in carica (Ministero dell'Interno, Anagrafe degli amministratori locali), vuoto quando il comune è retto da commissari
+sindaco_data_elezione         Data dell'elezione del sindaco in carica
+giunta                        I componenti della giunta (il vicesindaco e gli assessori), ognuno con il nome e la carica, nell'ordine della fonte
+prossime_elezioni_anno        Anno stimato delle prossime elezioni comunali: cinque anni dopo l'elezione del sindaco in carica, sei per un'elezione da luglio in poi (una fine anticipata del mandato lo sposta); vuoto in Valle d'Aosta, i cui comuni votano in un proprio turno autunnale
+amministratori_data           Data dell'elenco del Ministero dell'Interno da cui vengono sindaco, giunta e prossime elezioni
+comune_montano                true se il comune è nell'elenco dei comuni montani del DPCM 11 maggio 2026 n. 121, false per tutti gli altri
+comuni_montani_data           Edizione (anno e mese) dell'elenco dei comuni montani
+zona_climatica                Zona climatica del comune, da A (più mite) a F (più fredda), dal DPR 412/1993 Allegato A e dai decreti che lo modificano; vuota dove il comune non ha una riga sola da prendere: è nato da una fusione o da un'incorporazione e nessun decreto successivo lo nomina, oppure è nato dopo il 1993 e nessun decreto lo nomina
+gradi_giorno                  Gradi giorno del comune (DPR 412/1993). Di solito la zona climatica ne segue il valore (fino a 600 zona A, fino a 900 B, fino a 1.400 C, fino a 2.100 D, fino a 3.000 E, oltre 3.000 F), ma vale la zona pubblicata: alcuni comuni sono assegnati a un'altra zona dall'Allegato o da un decreto (Cunico, Vito d'Asio)
+riscaldamento                 Limiti di accensione del riscaldamento della zona climatica (DPR 74/2013, art. 4): le date del periodo di accensione e le ore al giorno, oppure nessun limite per la zona F
+
+
+TABELLA cap: una riga per comune e CAP
+
+codice_istat                  Codice ISTAT del comune (collega la tabella comuni)
+cap                           Un CAP del comune
+
+
+TABELLA province: una riga per provincia
+
+codice_provincia              Codice ISTAT della provincia
+sigla_provincia               Sigla della provincia
+provincia                     Provincia, città metropolitana o unità equivalente
+tipo_uts                      Tipo di unità territoriale sovracomunale ISTAT (codice)
+codice_regione                Codice ISTAT della regione
+regione                       Denominazione della regione
+comuni                        Numero di comuni
+
+
+TABELLA regioni: una riga per regione
+
+codice_regione                Codice ISTAT della regione
+regione                       Denominazione della regione
+ripartizione                  Ripartizione geografica ISTAT
+province                      Numero di province
+comuni                        Numero di comuni
+
+
+TABELLA frazioni: una riga per località (frazione) di un comune
+
+codice_istat                  Codice ISTAT del comune (collega la tabella comuni)
+localita                      Nome della località (frazione)
+tipo                          Tipo di località: centro abitato o nucleo abitato
+
+
+TABELLA localita_produttive: una riga per area industriale o artigianale con un nome
+
+codice_istat                  Codice ISTAT del comune (collega la tabella comuni)
+localita                      Nome dell'area industriale o artigianale
+
+
+ATTRIBUZIONI E LICENZE
+
+Questo archivio è costruito a partire da fonti pubbliche. Le fonti e le loro licenze:
+
+- ISTAT (Istituto Nazionale di Statistica): elenco dei comuni (SITUAS), popolazione per età e
+  sesso, confini amministrativi, località e censimento 2021 (Basi territoriali). Licenza Creative Commons Attribuzione 4.0 (CC BY 4.0).
+  https://www.istat.it
+  ISTAT, Variazioni amministrative e territoriali dei comuni dal 1991, licenza CC BY 4.0.
+- IndicePA (Agenzia per l'Italia Digitale): PEC, email, indirizzo e sito web degli enti.
+  Licenza Creative Commons Attribuzione 4.0 (CC BY 4.0). https://www.indicepa.gov.it
+- Dipartimento della Protezione Civile - Presidenza del Consiglio dei Ministri: classificazione sismica dei
+  comuni. Licenza Creative Commons Attribuzione 4.0 (CC BY 4.0). https://rischi.protezionecivile.gov.it
+- ISPRA (Istituto Superiore per la Protezione e la Ricerca Ambientale): indicatori di pericolosità da frane e
+  alluvioni (IdroGEO) e raccolta differenziata (Catasto rifiuti). Licenza Creative Commons Attribuzione 4.0 (CC BY 4.0). https://idrogeo.isprambiente.it
+- Ministero dell'Interno: sindaco, giunta e anno delle prossime elezioni (Anagrafe degli amministratori locali).
+  Licenza Creative Commons Attribuzione 4.0 (CC BY 4.0). https://dait.interno.gov.it
+- Presidenza del Consiglio dei ministri, Dipartimento per gli affari regionali e le autonomie: elenco dei comuni montani
+  (DPCM 11 maggio 2026, n. 121), atto ufficiale riutilizzabile (L. 633/1941, art. 5). https://www.affariregionali.it
+- Presidenza della Repubblica, decreti pubblicati nella Gazzetta Ufficiale: zona climatica e gradi giorno dei comuni
+  (DPR 26 agosto 1993, n. 412, e decreti di modifica) e limiti di accensione degli impianti termici (DPR 16
+  aprile 2013, n. 74). Atti ufficiali riutilizzabili (L. 633/1941, art. 5). https://www.gazzettaufficiale.it
+- OpenStreetMap: CAP dei comuni con più CAP e CAP per via; nel piano Aggiornato Pro, quartieri e
+  zone per CAP (tabella cap_zone) delle città elencate su https://comunidb.it/dati: un CAP senza
+  righe non ha dati sui quartieri. © OpenStreetMap contributors.
+  Open Database License (ODbL) 1.0: https://www.openstreetmap.org/copyright
+  Le tabelle derivate da OpenStreetMap (CAP, CAP per via, quartieri e zone per CAP) restano sotto
+  licenza ODbL: chi le riceve può ridistribuirle alle condizioni della ODbL.
+- Wikidata: santo patrono, giorno della festa e prefisso telefonico. Licenza CC0 1.0.
+  https://www.wikidata.org
+
+I dati sono forniti così come sono, senza garanzia di completezza o esattezza.
